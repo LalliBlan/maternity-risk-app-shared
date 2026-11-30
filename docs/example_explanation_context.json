@@ -1,0 +1,1184 @@
+{
+  "patient_id": "PT00001",
+  "pregnancy_id": "PG00001",
+  "visit_id": "PG00001_V05",
+  "prediction_run_id": "RUN_PG00001_V05",
+  "feature_snapshot_id": "SNAP_PG00001_V05",
+  "feature_schema_version": "DEMO_dictionary_v1",
+  "feature_cutoff_at": "2023-07-16T09:40:00Z",
+  "gestational_age_days": 196,
+  "gestational_age_weeks": "28.0",
+  "pregnancy": {
+    "patient_id": "PT00001",
+    "pregnancy_id": "PG00001",
+    "baseline_recorded_at": "2023-02-26T09:00:00Z",
+    "pregnancy_start_date": "2023-01-01",
+    "values": [
+      {
+        "name": "maternal_age_years",
+        "value": "28"
+      },
+      {
+        "name": "height_cm",
+        "value": "161.1"
+      },
+      {
+        "name": "prepregnancy_weight_kg",
+        "value": "75.005"
+      },
+      {
+        "name": "prepregnancy_bmi",
+        "value": "28.9"
+      },
+      {
+        "name": "race",
+        "value": "White"
+      },
+      {
+        "name": "ethnicity",
+        "value": "Hispanic/Latina"
+      },
+      {
+        "name": "insurance_type",
+        "value": "other"
+      },
+      {
+        "name": "smoking_status_baseline",
+        "value": "never"
+      },
+      {
+        "name": "assisted_reproduction",
+        "value": false
+      },
+      {
+        "name": "chronic_hypertension",
+        "value": false
+      },
+      {
+        "name": "pregestational_diabetes",
+        "value": false
+      },
+      {
+        "name": "prediabetes_history",
+        "value": false
+      },
+      {
+        "name": "pcos_history",
+        "value": false
+      },
+      {
+        "name": "chronic_kidney_disease",
+        "value": false
+      },
+      {
+        "name": "autoimmune_disease",
+        "value": null
+      },
+      {
+        "name": "family_history_diabetes",
+        "value": false
+      },
+      {
+        "name": "family_history_preeclampsia",
+        "value": false
+      },
+      {
+        "name": "prior_bariatric_surgery",
+        "value": false
+      },
+      {
+        "name": "prior_gdm",
+        "value": false
+      },
+      {
+        "name": "prior_preeclampsia",
+        "value": false
+      },
+      {
+        "name": "prior_cesarean",
+        "value": false
+      },
+      {
+        "name": "prior_macrosomic_infant",
+        "value": false
+      },
+      {
+        "name": "prior_preterm_delivery",
+        "value": false
+      },
+      {
+        "name": "prior_stillbirth",
+        "value": false
+      },
+      {
+        "name": "gravidity",
+        "value": 1
+      },
+      {
+        "name": "parity",
+        "value": 0
+      },
+      {
+        "name": "fetus_count",
+        "value": 1
+      }
+    ]
+  },
+  "visit": {
+    "visit_id": "PG00001_V05",
+    "pregnancy_id": "PG00001",
+    "visit_started_at": "2023-07-16T09:00:00Z",
+    "feature_cutoff_at": "2023-07-16T09:40:00Z",
+    "gestational_age_days": 196,
+    "gestational_age_weeks": "28.0",
+    "values": [
+      {
+        "name": "current_weight_kg",
+        "value": "78.843"
+      },
+      {
+        "name": "gestational_weight_gain_kg",
+        "value": "3.838"
+      },
+      {
+        "name": "current_bmi",
+        "value": "30.38"
+      },
+      {
+        "name": "systolic_bp_mm_hg",
+        "value": "102.2"
+      },
+      {
+        "name": "diastolic_bp_mm_hg",
+        "value": "63.0"
+      },
+      {
+        "name": "mean_arterial_pressure_mm_hg",
+        "value": "76.067"
+      },
+      {
+        "name": "heart_rate_bpm",
+        "value": "97.1"
+      },
+      {
+        "name": "smoking_status_current",
+        "value": "never"
+      },
+      {
+        "name": "gdm_known",
+        "value": false
+      },
+      {
+        "name": "preeclampsia_known",
+        "value": false
+      },
+      {
+        "name": "gestational_hypertension_known",
+        "value": false
+      },
+      {
+        "name": "insulin_active",
+        "value": false
+      },
+      {
+        "name": "antihypertensive_active",
+        "value": false
+      },
+      {
+        "name": "low_dose_aspirin_active",
+        "value": false
+      },
+      {
+        "name": "nutrition_counseling_received",
+        "value": false
+      },
+      {
+        "name": "planned_cesarean_current",
+        "value": false
+      }
+    ]
+  },
+  "feature_values": [
+    {
+      "name": "maternal_age_years",
+      "value": "28"
+    },
+    {
+      "name": "height_cm",
+      "value": "161.1"
+    },
+    {
+      "name": "prepregnancy_weight_kg",
+      "value": "75.005"
+    },
+    {
+      "name": "prepregnancy_bmi",
+      "value": "28.9"
+    },
+    {
+      "name": "race",
+      "value": "White"
+    },
+    {
+      "name": "ethnicity",
+      "value": "Hispanic/Latina"
+    },
+    {
+      "name": "insurance_type",
+      "value": "other"
+    },
+    {
+      "name": "smoking_status_baseline",
+      "value": "never"
+    },
+    {
+      "name": "assisted_reproduction",
+      "value": false
+    },
+    {
+      "name": "chronic_hypertension",
+      "value": false
+    },
+    {
+      "name": "pregestational_diabetes",
+      "value": false
+    },
+    {
+      "name": "prediabetes_history",
+      "value": false
+    },
+    {
+      "name": "pcos_history",
+      "value": false
+    },
+    {
+      "name": "chronic_kidney_disease",
+      "value": false
+    },
+    {
+      "name": "autoimmune_disease",
+      "value": null
+    },
+    {
+      "name": "family_history_diabetes",
+      "value": false
+    },
+    {
+      "name": "family_history_preeclampsia",
+      "value": false
+    },
+    {
+      "name": "prior_bariatric_surgery",
+      "value": false
+    },
+    {
+      "name": "prior_gdm",
+      "value": false
+    },
+    {
+      "name": "prior_preeclampsia",
+      "value": false
+    },
+    {
+      "name": "prior_cesarean",
+      "value": false
+    },
+    {
+      "name": "prior_macrosomic_infant",
+      "value": false
+    },
+    {
+      "name": "prior_preterm_delivery",
+      "value": false
+    },
+    {
+      "name": "prior_stillbirth",
+      "value": false
+    },
+    {
+      "name": "gravidity",
+      "value": 1
+    },
+    {
+      "name": "parity",
+      "value": 0
+    },
+    {
+      "name": "fetus_count",
+      "value": 1
+    },
+    {
+      "name": "gestational_age_days",
+      "value": 196
+    },
+    {
+      "name": "gestational_age_weeks",
+      "value": "28.0"
+    },
+    {
+      "name": "current_weight_kg",
+      "value": "78.843"
+    },
+    {
+      "name": "gestational_weight_gain_kg",
+      "value": "3.838"
+    },
+    {
+      "name": "current_bmi",
+      "value": "30.38"
+    },
+    {
+      "name": "systolic_bp_mm_hg",
+      "value": "102.2"
+    },
+    {
+      "name": "diastolic_bp_mm_hg",
+      "value": "63.0"
+    },
+    {
+      "name": "mean_arterial_pressure_mm_hg",
+      "value": "76.067"
+    },
+    {
+      "name": "heart_rate_bpm",
+      "value": "97.1"
+    },
+    {
+      "name": "smoking_status_current",
+      "value": "never"
+    },
+    {
+      "name": "gdm_known",
+      "value": false
+    },
+    {
+      "name": "preeclampsia_known",
+      "value": false
+    },
+    {
+      "name": "gestational_hypertension_known",
+      "value": false
+    },
+    {
+      "name": "insulin_active",
+      "value": false
+    },
+    {
+      "name": "antihypertensive_active",
+      "value": false
+    },
+    {
+      "name": "low_dose_aspirin_active",
+      "value": false
+    },
+    {
+      "name": "nutrition_counseling_received",
+      "value": false
+    },
+    {
+      "name": "planned_cesarean_current",
+      "value": false
+    },
+    {
+      "name": "glucose_challenge_50g_1h",
+      "value": "111.004"
+    },
+    {
+      "name": "ogtt_fasting",
+      "value": null
+    },
+    {
+      "name": "ogtt_1h",
+      "value": null
+    },
+    {
+      "name": "ogtt_2h",
+      "value": null
+    },
+    {
+      "name": "ogtt_3h",
+      "value": null
+    },
+    {
+      "name": "hba1c",
+      "value": "4.978"
+    },
+    {
+      "name": "fasting_glucose",
+      "value": "86.107"
+    },
+    {
+      "name": "platelet_count",
+      "value": "275.909"
+    },
+    {
+      "name": "serum_creatinine",
+      "value": "0.619"
+    },
+    {
+      "name": "ast",
+      "value": "20.206"
+    },
+    {
+      "name": "alt",
+      "value": "13.093"
+    },
+    {
+      "name": "urine_protein_creatinine_ratio",
+      "value": "0.096"
+    },
+    {
+      "name": "hemoglobin",
+      "value": "10.521"
+    },
+    {
+      "name": "estimated_fetal_weight_g",
+      "value": "2602.254"
+    },
+    {
+      "name": "estimated_fetal_weight_percentile",
+      "value": "46.964"
+    },
+    {
+      "name": "abdominal_circumference_percentile",
+      "value": "48.52"
+    },
+    {
+      "name": "amniotic_fluid_index_cm",
+      "value": "9.059"
+    },
+    {
+      "name": "fetal_presentation",
+      "value": "cephalic"
+    },
+    {
+      "name": "placental_location",
+      "value": "fundal"
+    },
+    {
+      "name": "systolic_bp_change_mm_hg",
+      "value": "-6.0"
+    },
+    {
+      "name": "diastolic_bp_change_mm_hg",
+      "value": "-4.4"
+    },
+    {
+      "name": "systolic_bp_slope_mm_hg_per_week",
+      "value": "0.027"
+    },
+    {
+      "name": "max_systolic_bp_to_date_mm_hg",
+      "value": "108.2"
+    },
+    {
+      "name": "weight_change_since_prior_kg",
+      "value": "0.769"
+    },
+    {
+      "name": "weight_gain_rate_kg_per_week",
+      "value": "0.3364"
+    },
+    {
+      "name": "efw_percentile_change",
+      "value": "-5.818"
+    },
+    {
+      "name": "prenatal_visits_to_date",
+      "value": "5"
+    },
+    {
+      "name": "days_since_previous_visit",
+      "value": "16"
+    },
+    {
+      "name": "latest_glucose_value_mg_dl",
+      "value": "111.004"
+    },
+    {
+      "name": "glucose_test_type",
+      "value": "glucose_challenge_50g_1h:not_applicable"
+    },
+    {
+      "name": "days_since_latest_glucose",
+      "value": "27.014"
+    },
+    {
+      "name": "days_since_latest_platelet_count",
+      "value": "27.014"
+    },
+    {
+      "name": "days_since_latest_creatinine",
+      "value": "27.014"
+    },
+    {
+      "name": "days_since_latest_urine_protein",
+      "value": "27.014"
+    },
+    {
+      "name": "days_since_latest_ultrasound",
+      "value": "0.014"
+    }
+  ],
+  "predictions": [
+    {
+      "prediction_id": "PRED_PG00001_V05_gdm",
+      "prediction_run_id": "RUN_PG00001_V05",
+      "visit_id": "PG00001_V05",
+      "pregnancy_id": "PG00001",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "model_version": "MOCK_NO_TRAINED_NN_v1",
+      "preprocessing_version": "MOCK_none_v1",
+      "calibration_version": "MOCK_uncalibrated",
+      "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+      "outcome_name": "gdm",
+      "predicted_probability": "0.1186577218",
+      "risk_category": "Low",
+      "prediction_status": "scored",
+      "prediction_timestamp": "2023-07-16T09:40:02Z",
+      "feature_cutoff_at": "2023-07-16T09:40:00Z",
+      "gestational_age_days": 196,
+      "status_reason": null,
+      "prediction_source": "synthetic_mock",
+      "is_synthetic": true,
+      "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+      "base_value_logit": "-1.65",
+      "other_features_contribution_logit": "0.057847",
+      "model_input_features": [
+        "prepregnancy_bmi",
+        "maternal_age_years",
+        "gestational_age_days",
+        "fasting_glucose",
+        "glucose_challenge_50g_1h",
+        "family_history_diabetes",
+        "prior_gdm",
+        "pcos_history",
+        "prediabetes_history",
+        "gestational_weight_gain_kg",
+        "hba1c"
+      ],
+      "top_5_shap": [
+        {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "gdm",
+          "rank": 1,
+          "feature_name": "gestational_age_days",
+          "feature_value": 196,
+          "shap_value": "-0.168",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "gdm",
+          "rank": 2,
+          "feature_name": "gestational_weight_gain_kg",
+          "feature_value": "3.838",
+          "shap_value": "-0.07905",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "gdm",
+          "rank": 3,
+          "feature_name": "prepregnancy_bmi",
+          "feature_value": "28.9",
+          "shap_value": "-0.0605",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "gdm",
+          "rank": 4,
+          "feature_name": "hba1c",
+          "feature_value": "4.978",
+          "shap_value": "-0.0555",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "gdm",
+          "rank": 5,
+          "feature_name": "maternal_age_years",
+          "feature_value": "28",
+          "shap_value": "-0.05",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        }
+      ]
+    },
+    {
+      "prediction_id": "PRED_PG00001_V05_preeclampsia",
+      "prediction_run_id": "RUN_PG00001_V05",
+      "visit_id": "PG00001_V05",
+      "pregnancy_id": "PG00001",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "model_version": "MOCK_NO_TRAINED_NN_v1",
+      "preprocessing_version": "MOCK_none_v1",
+      "calibration_version": "MOCK_uncalibrated",
+      "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+      "outcome_name": "preeclampsia",
+      "predicted_probability": "0.0607008107",
+      "risk_category": "Low",
+      "prediction_status": "scored",
+      "prediction_timestamp": "2023-07-16T09:40:02Z",
+      "feature_cutoff_at": "2023-07-16T09:40:00Z",
+      "gestational_age_days": 196,
+      "status_reason": null,
+      "prediction_source": "synthetic_mock",
+      "is_synthetic": true,
+      "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+      "base_value_logit": "-1.65",
+      "other_features_contribution_logit": "-0.10745",
+      "model_input_features": [
+        "prepregnancy_bmi",
+        "maternal_age_years",
+        "gestational_age_days",
+        "systolic_bp_mm_hg",
+        "diastolic_bp_mm_hg",
+        "systolic_bp_change_mm_hg",
+        "chronic_hypertension",
+        "prior_preeclampsia",
+        "urine_protein_creatinine_ratio",
+        "platelet_count",
+        "serum_creatinine",
+        "gestational_hypertension_known"
+      ],
+      "top_5_shap": [
+        {
+          "prediction_id": "PRED_PG00001_V05_preeclampsia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "preeclampsia",
+          "rank": 1,
+          "feature_name": "systolic_bp_mm_hg",
+          "feature_value": "102.2",
+          "shap_value": "-0.441",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_preeclampsia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "preeclampsia",
+          "rank": 2,
+          "feature_name": "diastolic_bp_mm_hg",
+          "feature_value": "63.0",
+          "shap_value": "-0.175",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_preeclampsia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "preeclampsia",
+          "rank": 3,
+          "feature_name": "gestational_age_days",
+          "feature_value": 196,
+          "shap_value": "-0.168",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_preeclampsia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "preeclampsia",
+          "rank": 4,
+          "feature_name": "systolic_bp_change_mm_hg",
+          "feature_value": "-6.0",
+          "shap_value": "-0.12",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_preeclampsia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "preeclampsia",
+          "rank": 5,
+          "feature_name": "platelet_count",
+          "feature_value": "275.909",
+          "shap_value": "-0.077727",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        }
+      ]
+    },
+    {
+      "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+      "prediction_run_id": "RUN_PG00001_V05",
+      "visit_id": "PG00001_V05",
+      "pregnancy_id": "PG00001",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "model_version": "MOCK_NO_TRAINED_NN_v1",
+      "preprocessing_version": "MOCK_none_v1",
+      "calibration_version": "MOCK_uncalibrated",
+      "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+      "outcome_name": "emergency_cesarean",
+      "predicted_probability": "0.1142896462",
+      "risk_category": "Low",
+      "prediction_status": "scored",
+      "prediction_timestamp": "2023-07-16T09:40:02Z",
+      "feature_cutoff_at": "2023-07-16T09:40:00Z",
+      "gestational_age_days": 196,
+      "status_reason": null,
+      "prediction_source": "synthetic_mock",
+      "is_synthetic": true,
+      "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+      "base_value_logit": "-1.55",
+      "other_features_contribution_logit": "-0.153004",
+      "model_input_features": [
+        "prepregnancy_bmi",
+        "maternal_age_years",
+        "gestational_age_days",
+        "prior_cesarean",
+        "parity",
+        "fetal_presentation",
+        "estimated_fetal_weight_percentile",
+        "systolic_bp_mm_hg",
+        "gdm_known",
+        "preeclampsia_known",
+        "gestational_weight_gain_kg"
+      ],
+      "top_5_shap": [
+        {
+          "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "emergency_cesarean",
+          "rank": 1,
+          "feature_name": "gestational_age_days",
+          "feature_value": 196,
+          "shap_value": "-0.168",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "emergency_cesarean",
+          "rank": 2,
+          "feature_name": "parity",
+          "feature_value": 0,
+          "shap_value": "0.12",
+          "shap_scale": "log_odds",
+          "direction": "increases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "emergency_cesarean",
+          "rank": 3,
+          "feature_name": "systolic_bp_mm_hg",
+          "feature_value": "102.2",
+          "shap_value": "-0.1176",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "emergency_cesarean",
+          "rank": 4,
+          "feature_name": "fetal_presentation",
+          "feature_value": "cephalic",
+          "shap_value": "-0.1",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "emergency_cesarean",
+          "rank": 5,
+          "feature_name": "gestational_weight_gain_kg",
+          "feature_value": "3.838",
+          "shap_value": "-0.07905",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        }
+      ]
+    },
+    {
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "prediction_run_id": "RUN_PG00001_V05",
+      "visit_id": "PG00001_V05",
+      "pregnancy_id": "PG00001",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "model_version": "MOCK_NO_TRAINED_NN_v1",
+      "preprocessing_version": "MOCK_none_v1",
+      "calibration_version": "MOCK_uncalibrated",
+      "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+      "outcome_name": "lga_macrosomia",
+      "predicted_probability": "0.0895662956",
+      "risk_category": "Low",
+      "prediction_status": "scored",
+      "prediction_timestamp": "2023-07-16T09:40:02Z",
+      "feature_cutoff_at": "2023-07-16T09:40:00Z",
+      "gestational_age_days": 196,
+      "status_reason": null,
+      "prediction_source": "synthetic_mock",
+      "is_synthetic": true,
+      "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+      "base_value_logit": "-1.7",
+      "other_features_contribution_logit": "-0.014102",
+      "model_input_features": [
+        "prepregnancy_bmi",
+        "maternal_age_years",
+        "gestational_age_days",
+        "estimated_fetal_weight_percentile",
+        "abdominal_circumference_percentile",
+        "fasting_glucose",
+        "gestational_weight_gain_kg",
+        "prior_macrosomic_infant",
+        "gdm_known",
+        "pregestational_diabetes"
+      ],
+      "top_5_shap": [
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 1,
+          "feature_name": "gestational_weight_gain_kg",
+          "feature_value": "3.838",
+          "shap_value": "-0.18972",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 2,
+          "feature_name": "gestational_age_days",
+          "feature_value": 196,
+          "shap_value": "-0.168",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 3,
+          "feature_name": "estimated_fetal_weight_percentile",
+          "feature_value": "46.964",
+          "shap_value": "-0.13662",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 4,
+          "feature_name": "prepregnancy_bmi",
+          "feature_value": "28.9",
+          "shap_value": "-0.0605",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 5,
+          "feature_name": "maternal_age_years",
+          "feature_value": "28",
+          "shap_value": "-0.05",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        }
+      ]
+    }
+  ],
+  "observation_provenance": [
+    {
+      "feature_name": "glucose_challenge_50g_1h",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000018",
+      "measured_at": "2023-06-19T09:20:00Z",
+      "available_at": "2023-06-20T15:20:00Z",
+      "unit": "mg/dL",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "ogtt_fasting",
+      "provenance_status": "present",
+      "measurement_missing": true,
+      "observation_id": null,
+      "measured_at": null,
+      "available_at": null,
+      "unit": null,
+      "missing_reason": "not_ordered"
+    },
+    {
+      "feature_name": "ogtt_1h",
+      "provenance_status": "present",
+      "measurement_missing": true,
+      "observation_id": null,
+      "measured_at": null,
+      "available_at": null,
+      "unit": null,
+      "missing_reason": "not_ordered"
+    },
+    {
+      "feature_name": "ogtt_2h",
+      "provenance_status": "present",
+      "measurement_missing": true,
+      "observation_id": null,
+      "measured_at": null,
+      "available_at": null,
+      "unit": null,
+      "missing_reason": "not_ordered"
+    },
+    {
+      "feature_name": "ogtt_3h",
+      "provenance_status": "present",
+      "measurement_missing": true,
+      "observation_id": null,
+      "measured_at": null,
+      "available_at": null,
+      "unit": null,
+      "missing_reason": "not_ordered"
+    },
+    {
+      "feature_name": "hba1c",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000016",
+      "measured_at": "2023-06-19T09:20:00Z",
+      "available_at": "2023-06-20T11:20:00Z",
+      "unit": "%",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "fasting_glucose",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000015",
+      "measured_at": "2023-06-19T09:20:00Z",
+      "available_at": "2023-06-19T22:20:00Z",
+      "unit": "mg/dL",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "platelet_count",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000019",
+      "measured_at": "2023-06-19T09:20:00Z",
+      "available_at": "2023-06-19T21:20:00Z",
+      "unit": "10^9/L",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "serum_creatinine",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000020",
+      "measured_at": "2023-06-19T09:20:00Z",
+      "available_at": "2023-06-20T08:20:00Z",
+      "unit": "mg/dL",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "ast",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000021",
+      "measured_at": "2023-06-19T09:20:00Z",
+      "available_at": "2023-06-20T04:20:00Z",
+      "unit": "U/L",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "alt",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000022",
+      "measured_at": "2023-06-19T09:20:00Z",
+      "available_at": "2023-06-20T02:20:00Z",
+      "unit": "U/L",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "urine_protein_creatinine_ratio",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000023",
+      "measured_at": "2023-06-19T09:20:00Z",
+      "available_at": "2023-06-20T10:20:00Z",
+      "unit": "mg/mg",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "hemoglobin",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000003",
+      "measured_at": "2023-03-25T09:20:00Z",
+      "available_at": "2023-03-26T17:20:00Z",
+      "unit": "g/dL",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "estimated_fetal_weight_g",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000024",
+      "measured_at": "2023-07-16T09:20:00Z",
+      "available_at": "2023-07-16T09:30:00Z",
+      "unit": "g",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "estimated_fetal_weight_percentile",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000025",
+      "measured_at": "2023-07-16T09:20:00Z",
+      "available_at": "2023-07-16T09:30:00Z",
+      "unit": "percentile",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "abdominal_circumference_percentile",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000011",
+      "measured_at": "2023-05-21T09:20:00Z",
+      "available_at": "2023-05-21T09:30:00Z",
+      "unit": "percentile",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "amniotic_fluid_index_cm",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000012",
+      "measured_at": "2023-05-21T09:20:00Z",
+      "available_at": "2023-05-21T09:30:00Z",
+      "unit": "cm",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "fetal_presentation",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000028",
+      "measured_at": "2023-07-16T09:20:00Z",
+      "available_at": "2023-07-16T09:30:00Z",
+      "unit": "—",
+      "missing_reason": null
+    },
+    {
+      "feature_name": "placental_location",
+      "provenance_status": "present",
+      "measurement_missing": false,
+      "observation_id": "OBS0000029",
+      "measured_at": "2023-07-16T09:20:00Z",
+      "available_at": "2023-07-16T09:30:00Z",
+      "unit": "—",
+      "missing_reason": null
+    }
+  ],
+  "completeness": {
+    "status": "complete",
+    "expected_provenance_records": 19,
+    "present_provenance_records": 19,
+    "missing_provenance_features": [],
+    "missing_measurement_features": [
+      "ogtt_fasting",
+      "ogtt_1h",
+      "ogtt_2h",
+      "ogtt_3h"
+    ],
+    "missing_snapshot_features": [
+      "autoimmune_disease",
+      "ogtt_fasting",
+      "ogtt_1h",
+      "ogtt_2h",
+      "ogtt_3h"
+    ],
+    "imputed_driver_features": [],
+    "policy": "reject",
+    "measurement_values_checked_as_of_cutoff": true
+  },
+  "is_synthetic": true,
+  "clinically_validated": false,
+  "explanation_limitations": [
+    "Synthetic mock predictions and simulated contributions, not clinically validated.",
+    "Contributions are associations in log odds, not causal effects or percentage points.",
+    "Top five drivers omit other inputs; retain supplied baseline and residual.",
+    "Imputed raw values are missing measurements, not observed clinical findings.",
+    "Derived feature values are supplied snapshots, not independently recomputed here."
+  ]
+}

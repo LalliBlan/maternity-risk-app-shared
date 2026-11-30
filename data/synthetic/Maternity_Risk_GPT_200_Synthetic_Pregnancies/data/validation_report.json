@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "checks": {
+    "unique_primary_keys": "passed",
+    "foreign_keys": "passed",
+    "no_post_delivery_visits": "passed",
+    "late_pregnancy_scoring_only": "passed",
+    "four_heads_each_scoring_visit": "passed",
+    "lab_and_ultrasound_timestamps": "passed",
+    "baseline_timing": "passed",
+    "asof_observation_joins": "passed",
+    "bp_pair_consistency": "passed",
+    "bmi_and_weight_gain_consistency": "passed",
+    "nullable_masked_outputs": "passed",
+    "serving_predictions_depend_only_on_snapshot": "passed",
+    "delivery_endpoints_match_fixture_rules": "passed",
+    "risk_categories_match_config": "passed",
+    "exactly_top_five_per_scored_output": "passed",
+    "top_five_ranked_absolute": "passed",
+    "driver_values_match_snapshot": "passed",
+    "probability_reconciliation": "passed",
+    "label_mask_consistency": "passed",
+    "labels_match_event_time": "passed",
+    "gdm_mask_after_diagnosis_or_pregestational_diabetes": "passed",
+    "preeclampsia_mask_after_diagnosis": "passed",
+    "agent_payload_excludes_labels_and_scenarios": "passed",
+    "all_dictionary_fields_covered": "passed",
+    "every_measurement_code_has_available_examples": "passed",
+    "missing_measurements_present": "passed",
+    "no_complications_group_present": "passed",
+    "all_three_risk_categories_present": "passed",
+    "all_age_bands_present": "passed",
+    "all_three_risk_categories_per_head": "passed",
+    "all_probabilities_and_explanations_marked_mock": "passed",
+    "fixed_seed_reproducibility": "passed"
+  },
+  "counts": {
+    "pregnancies": 200,
+    "prenatal_visits": 1980,
+    "observations": 14479,
+    "feature_snapshot": 1980,
+    "outcome_events": 200,
+    "training_labels": 1180,
+    "predictions": 4720,
+    "shap_top5": 21250,
+    "agent_inputs": 1180
+  },
+  "scenario_counts": {
+    "no_complications_low": 20,
+    "no_complications_mixed": 20,
+    "no_complications_high": 20,
+    "gdm_early": 20,
+    "gdm_late": 20,
+    "preeclampsia": 20,
+    "emergency_cesarean": 20,
+    "lga_macrosomia": 20,
+    "multiple_complications": 20,
+    "pregestational_diabetes": 20
+  },
+  "age_band_counts": {
+    "25\u201329": 40,
+    "30\u201334": 40,
+    "40\u201345": 40,
+    "18\u201324": 40,
+    "35\u201339": 40
+  },
+  "age_min": 18,
+  "age_max": 45,
+  "risk_category_counts": {
+    "Low": 2256,
+    "High": 1188,
+    "Medium": 806
+  },
+  "risk_category_counts_by_head": {
+    "gdm": {
+      "Low": 453,
+      "High": 306,
+      "Medium": 27
+    },
+    "preeclampsia": {
+      "Low": 712,
+      "Medium": 151,
+      "High": 241
+    },
+    "emergency_cesarean": {
+      "Low": 545,
+      "High": 281,
+      "Medium": 354
+    },
+    "lga_macrosomia": {
+      "Low": 546,
+      "High": 360,
+      "Medium": 274
+    }
+  },
+  "prediction_status_counts": {
+    "scored": 4250,
+    "already_diagnosed": 354,
+    "not_applicable": 116
+  },
+  "no_target_complication_pregnancies": 80,
+  "eligible_positive_labels_by_head": {
+    "gdm": 76,
+    "preeclampsia": 160,
+    "emergency_cesarean": 239,
+    "lga_macrosomia": 236
+  },
+  "dictionary_field_count": 156,
+  "source": "synthetic_mock",
+  "clinical_validation": false
+}

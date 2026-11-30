@@ -1,0 +1,102 @@
+{
+  "mode": "offline_scripted_only",
+  "token_estimate_method": "serialized UTF-8 bytes / 4; approximate, not billing tokens",
+  "results": [
+    {
+      "outcome": "gdm",
+      "representation": "full",
+      "result": "explained",
+      "model_calls": 2,
+      "requests": [
+        {
+          "request_serialized_utf8_bytes": 6625,
+          "request_token_estimate": 1656,
+          "conservative_input_reservation": 10721,
+          "tool_payload_utf8_bytes": 0,
+          "structured_output_utf8_bytes": 0,
+          "structured_output_token_estimate": 0
+        },
+        {
+          "request_serialized_utf8_bytes": 40157,
+          "request_token_estimate": 10039,
+          "conservative_input_reservation": 44253,
+          "tool_payload_utf8_bytes": 30055,
+          "structured_output_utf8_bytes": 4375,
+          "structured_output_token_estimate": 1094
+        }
+      ]
+    },
+    {
+      "outcome": "gdm",
+      "representation": "compact",
+      "result": "explained",
+      "model_calls": 2,
+      "requests": [
+        {
+          "request_serialized_utf8_bytes": 6625,
+          "request_token_estimate": 1656,
+          "conservative_input_reservation": 10721,
+          "tool_payload_utf8_bytes": 0,
+          "structured_output_utf8_bytes": 0,
+          "structured_output_token_estimate": 0
+        },
+        {
+          "request_serialized_utf8_bytes": 17058,
+          "request_token_estimate": 4264,
+          "conservative_input_reservation": 21154,
+          "tool_payload_utf8_bytes": 9258,
+          "structured_output_utf8_bytes": 4375,
+          "structured_output_token_estimate": 1094
+        }
+      ]
+    },
+    {
+      "outcome": "preeclampsia",
+      "representation": "full",
+      "result": "explained",
+      "model_calls": 2,
+      "requests": [
+        {
+          "request_serialized_utf8_bytes": 6634,
+          "request_token_estimate": 1658,
+          "conservative_input_reservation": 10730,
+          "tool_payload_utf8_bytes": 0,
+          "structured_output_utf8_bytes": 0,
+          "structured_output_token_estimate": 0
+        },
+        {
+          "request_serialized_utf8_bytes": 40730,
+          "request_token_estimate": 10182,
+          "conservative_input_reservation": 44826,
+          "tool_payload_utf8_bytes": 30601,
+          "structured_output_utf8_bytes": 4623,
+          "structured_output_token_estimate": 1156
+        }
+      ]
+    },
+    {
+      "outcome": "preeclampsia",
+      "representation": "compact",
+      "result": "explained",
+      "model_calls": 2,
+      "requests": [
+        {
+          "request_serialized_utf8_bytes": 6634,
+          "request_token_estimate": 1658,
+          "conservative_input_reservation": 10730,
+          "tool_payload_utf8_bytes": 0,
+          "structured_output_utf8_bytes": 0,
+          "structured_output_token_estimate": 0
+        },
+        {
+          "request_serialized_utf8_bytes": 17990,
+          "request_token_estimate": 4498,
+          "conservative_input_reservation": 22086,
+          "tool_payload_utf8_bytes": 10129,
+          "structured_output_utf8_bytes": 4623,
+          "structured_output_token_estimate": 1156
+        }
+      ]
+    }
+  ]
+}

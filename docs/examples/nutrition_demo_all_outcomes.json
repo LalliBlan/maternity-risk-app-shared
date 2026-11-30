@@ -1,0 +1,1536 @@
+{
+  "execution": "newly_executed_mocked_sdk_workflows",
+  "visit_id": "PG00001_V05",
+  "warning": "Exercise-only nutrition education. Sources have not been clinically approved.",
+  "source_records_unchanged": true,
+  "outcomes": {
+    "gdm": {
+      "status": "completed",
+      "nutrition": {
+        "status": "education",
+        "output": {
+          "source_policy": "demo",
+          "exercise_policy_version": "nutrition-exercise-v1",
+          "visit_id": "PG00001_V05",
+          "selected_diagnosis": "gdm",
+          "clinical_context": "predicted_risk",
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "document_id": "NUTR-GDM-001",
+          "source_version": "v0.1",
+          "approval_scope": "clinical",
+          "status": "education",
+          "abstention_reason": null,
+          "narrative": "EXERCISE ONLY \u2014 not clinically validated. Sources are clinically unapproved; citations have not been independently verified. Not personalized clinical treatment.\nThe selected outcome represents predicted risk, not a confirmed diagnosis. General nutrition education for provider review; not personalized treatment.\nNutrition assessment and referral  Refer for individualized medical nutrition therapy with an RDN familiar with gestational diabetes; assess dietary intake, food access, culture, medications, glucose patterns, BMI, and gestational age. [ADA, ADAtool]\nFats and beverage choices  Prefer unsaturated fats, nuts/seeds, and pregnancy-safe fish or other lean proteins; limit sugar-sweetened beverages, highly processed foods, trans fats, and excess saturated fat. [ADA]",
+          "recommendations": [
+            {
+              "recommendation_id": "NUTR-GDM-001:R01",
+              "text": "Nutrition assessment and referral  Refer for individualized medical nutrition therapy with an RDN familiar with gestational diabetes; assess dietary intake, food access, culture, medications, glucose patterns, BMI, and gestational age. [ADA, ADAtool]",
+              "document_id": "NUTR-GDM-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p15",
+              "citation_ids": [
+                "NUTR-GDM-001:ADA",
+                "NUTR-GDM-001:ADAtool"
+              ],
+              "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+              "education_only": true
+            },
+            {
+              "recommendation_id": "NUTR-GDM-001:R04",
+              "text": "Fats and beverage choices  Prefer unsaturated fats, nuts/seeds, and pregnancy-safe fish or other lean proteins; limit sugar-sweetened beverages, highly processed foods, trans fats, and excess saturated fat. [ADA]",
+              "document_id": "NUTR-GDM-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p21",
+              "citation_ids": [
+                "NUTR-GDM-001:ADA"
+              ],
+              "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+              "education_only": true
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "NUTR-GDM-001:ADA",
+              "original_label": "ADA",
+              "bibliographic_text": "[ADA] American Diabetes Association Professional Practice Committee. \u201c15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes\u20142026.\u201d Diabetes Care, 2026. Publication: 2026. https://doi.org/10.2337/dc26-s015",
+              "url": "https://doi.org/10.2337/dc26-s015",
+              "source_locator": "word/document.xml:p34",
+              "verification_status": "unverified"
+            },
+            {
+              "citation_id": "NUTR-GDM-001:ADAtool",
+              "original_label": "ADAtool",
+              "bibliographic_text": "[ADAtool] American Diabetes Association. \u201cGestational Diabetes (GDM) Treatment,\u201d clinician reference, September 2026. Publication: September 2026. https://professional.diabetes.org/sites/dpro/files/2026-09/gdm-treatment-hcp.pdf",
+              "url": "https://professional.diabetes.org/sites/dpro/files/2026-09/gdm-treatment-hcp.pdf",
+              "source_locator": "word/document.xml:p35",
+              "verification_status": "unverified"
+            }
+          ],
+          "missing_evidence_warnings": [
+            "synthetic_prediction_context",
+            "general_education_not_personalized_treatment",
+            "patient_specific_applicability_requires_provider_review",
+            "predicted_risk_is_not_a_diagnosis",
+            "exercise_only_not_clinically_validated",
+            "citations_externally_unverified",
+            "exercise_applicability_not_clinically_reviewed",
+            "original_source_clinically_unapproved"
+          ],
+          "conditions_requiring_provider_review": [
+            {
+              "restriction_id": "NUTR-GDM-001:S1",
+              "text": "Do not recommend ketogenic or highly carbohydrate-restricted diets in pregnancy; do not target weight loss or caloric restriction without individualized obstetric/dietitian assessment.",
+              "source_locator": "word/document.xml:p26"
+            },
+            {
+              "restriction_id": "NUTR-GDM-001:S2",
+              "text": "Do not imply that 175 g/day is an individually optimized carbohydrate target or substitute for glucose-based adjustment.",
+              "source_locator": "word/document.xml:p27"
+            },
+            {
+              "restriction_id": "NUTR-GDM-001:S3",
+              "text": "Do not recommend delaying insulin or changing medication doses; possible hypoglycemia with insulin requires clinician guidance.",
+              "source_locator": "word/document.xml:p28"
+            },
+            {
+              "restriction_id": "NUTR-GDM-001:S4",
+              "text": "Respect nausea, food insecurity, allergies, eating disorders, and other pregnancy comorbidities.",
+              "source_locator": "word/document.xml:p29"
+            },
+            {
+              "restriction_id": "NUTR-GDM-001:S5",
+              "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+              "source_locator": "word/document.xml:p32"
+            }
+          ],
+          "guidance_type": "general_education_not_personalized_treatment",
+          "is_synthetic": true
+        },
+        "route": {
+          "source_policy": "demo",
+          "exercise_policy_version": "nutrition-exercise-v1",
+          "visit_id": "PG00001_V05",
+          "selected_diagnosis": "gdm",
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "clinical_context": "predicted_risk",
+          "prediction_status": "scored",
+          "masking_reason": null,
+          "policy_version": "explicit-selection-v1",
+          "knowledge_base_version": "nutrition-docx-import-v1",
+          "approval_scope": "clinical",
+          "document_id": "NUTR-GDM-001",
+          "source_version": "v0.1",
+          "approval_status": "unapproved",
+          "abstention_reason": null,
+          "warnings": [
+            "synthetic_prediction_context",
+            "general_education_not_personalized_treatment",
+            "patient_specific_applicability_requires_provider_review",
+            "predicted_risk_is_not_a_diagnosis",
+            "exercise_only_not_clinically_validated",
+            "citations_externally_unverified",
+            "exercise_applicability_not_clinically_reviewed",
+            "original_source_clinically_unapproved"
+          ],
+          "review_conditions": [
+            {
+              "restriction_id": "NUTR-GDM-001:S1",
+              "text": "Do not recommend ketogenic or highly carbohydrate-restricted diets in pregnancy; do not target weight loss or caloric restriction without individualized obstetric/dietitian assessment.",
+              "source_locator": "word/document.xml:p26"
+            },
+            {
+              "restriction_id": "NUTR-GDM-001:S2",
+              "text": "Do not imply that 175 g/day is an individually optimized carbohydrate target or substitute for glucose-based adjustment.",
+              "source_locator": "word/document.xml:p27"
+            },
+            {
+              "restriction_id": "NUTR-GDM-001:S3",
+              "text": "Do not recommend delaying insulin or changing medication doses; possible hypoglycemia with insulin requires clinician guidance.",
+              "source_locator": "word/document.xml:p28"
+            },
+            {
+              "restriction_id": "NUTR-GDM-001:S4",
+              "text": "Respect nausea, food insecurity, allergies, eating disorders, and other pregnancy comorbidities.",
+              "source_locator": "word/document.xml:p29"
+            },
+            {
+              "restriction_id": "NUTR-GDM-001:S5",
+              "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+              "source_locator": "word/document.xml:p32"
+            }
+          ],
+          "recommendations": [
+            {
+              "recommendation_id": "NUTR-GDM-001:R01",
+              "text": "Nutrition assessment and referral  Refer for individualized medical nutrition therapy with an RDN familiar with gestational diabetes; assess dietary intake, food access, culture, medications, glucose patterns, BMI, and gestational age. [ADA, ADAtool]",
+              "document_id": "NUTR-GDM-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p15",
+              "citation_ids": [
+                "NUTR-GDM-001:ADA",
+                "NUTR-GDM-001:ADAtool"
+              ],
+              "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+              "education_only": true
+            },
+            {
+              "recommendation_id": "NUTR-GDM-001:R04",
+              "text": "Fats and beverage choices  Prefer unsaturated fats, nuts/seeds, and pregnancy-safe fish or other lean proteins; limit sugar-sweetened beverages, highly processed foods, trans fats, and excess saturated fat. [ADA]",
+              "document_id": "NUTR-GDM-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p21",
+              "citation_ids": [
+                "NUTR-GDM-001:ADA"
+              ],
+              "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+              "education_only": true
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "NUTR-GDM-001:ADA",
+              "original_label": "ADA",
+              "bibliographic_text": "[ADA] American Diabetes Association Professional Practice Committee. \u201c15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes\u20142026.\u201d Diabetes Care, 2026. Publication: 2026. https://doi.org/10.2337/dc26-s015",
+              "url": "https://doi.org/10.2337/dc26-s015",
+              "source_locator": "word/document.xml:p34",
+              "verification_status": "unverified"
+            },
+            {
+              "citation_id": "NUTR-GDM-001:ADAtool",
+              "original_label": "ADAtool",
+              "bibliographic_text": "[ADAtool] American Diabetes Association. \u201cGestational Diabetes (GDM) Treatment,\u201d clinician reference, September 2026. Publication: September 2026. https://professional.diabetes.org/sites/dpro/files/2026-09/gdm-treatment-hcp.pdf",
+              "url": "https://professional.diabetes.org/sites/dpro/files/2026-09/gdm-treatment-hcp.pdf",
+              "source_locator": "word/document.xml:p35",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "authoritative_prediction": {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "visit_id": "PG00001_V05",
+          "pregnancy_id": "PG00001",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "model_version": "MOCK_NO_TRAINED_NN_v1",
+          "preprocessing_version": "MOCK_none_v1",
+          "calibration_version": "MOCK_uncalibrated",
+          "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+          "outcome_name": "gdm",
+          "predicted_probability": "0.1186577218",
+          "risk_category": "Low",
+          "prediction_status": "scored",
+          "prediction_timestamp": "2023-07-16T09:40:02Z",
+          "feature_cutoff_at": "2023-07-16T09:40:00Z",
+          "gestational_age_days": 196,
+          "status_reason": null,
+          "prediction_source": "synthetic_mock",
+          "is_synthetic": true,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "base_value_logit": "-1.65",
+          "other_features_contribution_logit": "0.057847",
+          "model_input_features": [
+            "prepregnancy_bmi",
+            "maternal_age_years",
+            "gestational_age_days",
+            "fasting_glucose",
+            "glucose_challenge_50g_1h",
+            "family_history_diabetes",
+            "prior_gdm",
+            "pcos_history",
+            "prediabetes_history",
+            "gestational_weight_gain_kg",
+            "hba1c"
+          ],
+          "top_5_shap": [
+            {
+              "prediction_id": "PRED_PG00001_V05_gdm",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "gdm",
+              "rank": 1,
+              "feature_name": "gestational_age_days",
+              "feature_value": 196,
+              "shap_value": "-0.168",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_gdm",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "gdm",
+              "rank": 2,
+              "feature_name": "gestational_weight_gain_kg",
+              "feature_value": "3.838",
+              "shap_value": "-0.07905",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_gdm",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "gdm",
+              "rank": 3,
+              "feature_name": "prepregnancy_bmi",
+              "feature_value": "28.9",
+              "shap_value": "-0.0605",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_gdm",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "gdm",
+              "rank": 4,
+              "feature_name": "hba1c",
+              "feature_value": "4.978",
+              "shap_value": "-0.0555",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_gdm",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "gdm",
+              "rank": 5,
+              "feature_name": "maternal_age_years",
+              "feature_value": "28",
+              "shap_value": "-0.05",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            }
+          ]
+        },
+        "message": "Validated general education.",
+        "execution": {
+          "tool_calls": 1,
+          "model_calls": 2,
+          "input_tokens": 20,
+          "output_tokens": 10,
+          "latency_ms": 11.264750006375834,
+          "failure_codes": [],
+          "sdk_guardrail_checked": true,
+          "application_validation_checked": true
+        },
+        "is_synthetic": true
+      },
+      "clinical_reviews": [
+        {
+          "review": {
+            "review_id": "272684bc-89d5-4f8c-9b11-25c8c9e0edd2",
+            "visit_id": "PG00001_V05",
+            "prediction_run_id": "RUN_PG00001_V05",
+            "reviewed_component": "risk",
+            "payload_sha256": "13ee65602cedb450f91d6221d81499ffa79ce8ee52688da14ba9e1f1851f50e7",
+            "status": "passed",
+            "findings": [],
+            "human_review_required": false,
+            "model_version": "offline-scripted-v1",
+            "review_policy_version": "clinical-review-v1"
+          },
+          "execution": {
+            "tool_calls": 1,
+            "model_calls": 2,
+            "input_tokens": 20,
+            "output_tokens": 10,
+            "latency_ms": 3.5614160005934536,
+            "failure_codes": [],
+            "sdk_guardrail_checked": true,
+            "application_validation_checked": true
+          },
+          "failure_code": null
+        },
+        {
+          "review": {
+            "review_id": "48103bf3-6976-4fdf-b41c-12f59b48dded",
+            "visit_id": "PG00001_V05",
+            "prediction_run_id": "RUN_PG00001_V05",
+            "reviewed_component": "nutrition",
+            "payload_sha256": "4fd37a3635bc5394fbf1162bd450b3c2357efb359c0e3bae1a550aa3742762d1",
+            "status": "passed",
+            "findings": [],
+            "human_review_required": false,
+            "model_version": "offline-scripted-v1",
+            "review_policy_version": "clinical-review-v1"
+          },
+          "execution": {
+            "tool_calls": 1,
+            "model_calls": 2,
+            "input_tokens": 20,
+            "output_tokens": 10,
+            "latency_ms": 44.91545900236815,
+            "failure_codes": [],
+            "sdk_guardrail_checked": true,
+            "application_validation_checked": true
+          },
+          "failure_code": null
+        }
+      ],
+      "release_decisions": [
+        {
+          "component": "risk",
+          "released": true,
+          "reason": "released",
+          "policy_version": "release-v1",
+          "exercise_only": false
+        },
+        {
+          "component": "nutrition",
+          "released": true,
+          "reason": "released",
+          "policy_version": "release-v1",
+          "exercise_only": true
+        }
+      ]
+    },
+    "preeclampsia": {
+      "status": "completed",
+      "nutrition": {
+        "status": "education",
+        "output": {
+          "source_policy": "demo",
+          "exercise_policy_version": "nutrition-exercise-v1",
+          "visit_id": "PG00001_V05",
+          "selected_diagnosis": "preeclampsia",
+          "clinical_context": "predicted_risk",
+          "prediction_id": "PRED_PG00001_V05_preeclampsia",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "document_id": "NUTR-PREECLAMPSIA-001",
+          "source_version": "v0.1",
+          "approval_scope": "clinical",
+          "status": "education",
+          "abstention_reason": null,
+          "narrative": "EXERCISE ONLY \u2014 not clinically validated. Sources are clinically unapproved; citations have not been independently verified. Not personalized clinical treatment.\nThe selected outcome represents predicted risk, not a confirmed diagnosis. General nutrition education for provider review; not personalized treatment.\nAssess calcium intake  Review dietary calcium from dairy or fortified alternatives, calcium-set tofu, and other culturally appropriate sources. Promote adequate dietary calcium. [WHOcal, NIH]\nBalanced prenatal diet  Encourage nutrient-dense meals supporting sufficient protein, iron, folate and other pregnancy needs, in line with individualized prenatal nutrition assessment. This supports general maternal health; it is not a proven treatment for preeclampsia. [NIH]",
+          "recommendations": [
+            {
+              "recommendation_id": "NUTR-PREECLAMPSIA-001:R01",
+              "text": "Assess calcium intake  Review dietary calcium from dairy or fortified alternatives, calcium-set tofu, and other culturally appropriate sources. Promote adequate dietary calcium. [WHOcal, NIH]",
+              "document_id": "NUTR-PREECLAMPSIA-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p15",
+              "citation_ids": [
+                "NUTR-PREECLAMPSIA-001:WHOcal",
+                "NUTR-PREECLAMPSIA-001:NIH"
+              ],
+              "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+              "education_only": true
+            },
+            {
+              "recommendation_id": "NUTR-PREECLAMPSIA-001:R03",
+              "text": "Balanced prenatal diet  Encourage nutrient-dense meals supporting sufficient protein, iron, folate and other pregnancy needs, in line with individualized prenatal nutrition assessment. This supports general maternal health; it is not a proven treatment for preeclampsia. [NIH]",
+              "document_id": "NUTR-PREECLAMPSIA-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p19",
+              "citation_ids": [
+                "NUTR-PREECLAMPSIA-001:NIH"
+              ],
+              "evidence_characterization": "Evidence characterization: General prenatal guidance; not a disease-specific treatment",
+              "education_only": true
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "NUTR-PREECLAMPSIA-001:WHOcal",
+              "original_label": "WHOcal",
+              "bibliographic_text": "[WHOcal] World Health Organization. \u201cWHO recommendation: Calcium supplementation during pregnancy for prevention of pre-eclampsia and its complications.\u201d Publication: November 3, 2018; reiterated in WHO 2025 maternal-health compilation. https://fctc.who.int/resources/publications/i/item/9789241550451",
+              "url": "https://fctc.who.int/resources/publications/i/item/9789241550451",
+              "source_locator": "word/document.xml:p32",
+              "verification_status": "unverified"
+            },
+            {
+              "citation_id": "NUTR-PREECLAMPSIA-001:NIH",
+              "original_label": "NIH",
+              "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. \u201cDietary Supplements and Life Stages: Pregnancy,\u201d health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "source_locator": "word/document.xml:p34",
+              "verification_status": "unverified"
+            }
+          ],
+          "missing_evidence_warnings": [
+            "synthetic_prediction_context",
+            "general_education_not_personalized_treatment",
+            "patient_specific_applicability_requires_provider_review",
+            "predicted_risk_is_not_a_diagnosis",
+            "exercise_only_not_clinically_validated",
+            "citations_externally_unverified",
+            "exercise_applicability_not_clinically_reviewed",
+            "original_source_clinically_unapproved"
+          ],
+          "conditions_requiring_provider_review": [
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S1",
+              "text": "Do not suggest calcium or food changes can treat an established case of preeclampsia or replace blood pressure surveillance, medications, or timely obstetric care.",
+              "source_locator": "word/document.xml:p24"
+            },
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S2",
+              "text": "High-dose calcium requires clinician oversight; assess calcium from diet, current supplements, kidney disease/stones, interactions, and timing relative to iron.",
+              "source_locator": "word/document.xml:p25"
+            },
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S3",
+              "text": "Avoid suggesting salt restriction as a preeclampsia prevention strategy or indiscriminate high-dose antioxidants.",
+              "source_locator": "word/document.xml:p26"
+            },
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S4",
+              "text": "Concerning symptoms such as severe headache, vision changes, right-upper-abdominal pain, or breathing difficulty require urgent medical assessment, not dietary troubleshooting.",
+              "source_locator": "word/document.xml:p27"
+            },
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S5",
+              "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+              "source_locator": "word/document.xml:p30"
+            }
+          ],
+          "guidance_type": "general_education_not_personalized_treatment",
+          "is_synthetic": true
+        },
+        "route": {
+          "source_policy": "demo",
+          "exercise_policy_version": "nutrition-exercise-v1",
+          "visit_id": "PG00001_V05",
+          "selected_diagnosis": "preeclampsia",
+          "prediction_id": "PRED_PG00001_V05_preeclampsia",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "clinical_context": "predicted_risk",
+          "prediction_status": "scored",
+          "masking_reason": null,
+          "policy_version": "explicit-selection-v1",
+          "knowledge_base_version": "nutrition-docx-import-v1",
+          "approval_scope": "clinical",
+          "document_id": "NUTR-PREECLAMPSIA-001",
+          "source_version": "v0.1",
+          "approval_status": "unapproved",
+          "abstention_reason": null,
+          "warnings": [
+            "synthetic_prediction_context",
+            "general_education_not_personalized_treatment",
+            "patient_specific_applicability_requires_provider_review",
+            "predicted_risk_is_not_a_diagnosis",
+            "exercise_only_not_clinically_validated",
+            "citations_externally_unverified",
+            "exercise_applicability_not_clinically_reviewed",
+            "original_source_clinically_unapproved"
+          ],
+          "review_conditions": [
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S1",
+              "text": "Do not suggest calcium or food changes can treat an established case of preeclampsia or replace blood pressure surveillance, medications, or timely obstetric care.",
+              "source_locator": "word/document.xml:p24"
+            },
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S2",
+              "text": "High-dose calcium requires clinician oversight; assess calcium from diet, current supplements, kidney disease/stones, interactions, and timing relative to iron.",
+              "source_locator": "word/document.xml:p25"
+            },
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S3",
+              "text": "Avoid suggesting salt restriction as a preeclampsia prevention strategy or indiscriminate high-dose antioxidants.",
+              "source_locator": "word/document.xml:p26"
+            },
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S4",
+              "text": "Concerning symptoms such as severe headache, vision changes, right-upper-abdominal pain, or breathing difficulty require urgent medical assessment, not dietary troubleshooting.",
+              "source_locator": "word/document.xml:p27"
+            },
+            {
+              "restriction_id": "NUTR-PREECLAMPSIA-001:S5",
+              "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+              "source_locator": "word/document.xml:p30"
+            }
+          ],
+          "recommendations": [
+            {
+              "recommendation_id": "NUTR-PREECLAMPSIA-001:R01",
+              "text": "Assess calcium intake  Review dietary calcium from dairy or fortified alternatives, calcium-set tofu, and other culturally appropriate sources. Promote adequate dietary calcium. [WHOcal, NIH]",
+              "document_id": "NUTR-PREECLAMPSIA-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p15",
+              "citation_ids": [
+                "NUTR-PREECLAMPSIA-001:WHOcal",
+                "NUTR-PREECLAMPSIA-001:NIH"
+              ],
+              "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+              "education_only": true
+            },
+            {
+              "recommendation_id": "NUTR-PREECLAMPSIA-001:R03",
+              "text": "Balanced prenatal diet  Encourage nutrient-dense meals supporting sufficient protein, iron, folate and other pregnancy needs, in line with individualized prenatal nutrition assessment. This supports general maternal health; it is not a proven treatment for preeclampsia. [NIH]",
+              "document_id": "NUTR-PREECLAMPSIA-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p19",
+              "citation_ids": [
+                "NUTR-PREECLAMPSIA-001:NIH"
+              ],
+              "evidence_characterization": "Evidence characterization: General prenatal guidance; not a disease-specific treatment",
+              "education_only": true
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "NUTR-PREECLAMPSIA-001:WHOcal",
+              "original_label": "WHOcal",
+              "bibliographic_text": "[WHOcal] World Health Organization. \u201cWHO recommendation: Calcium supplementation during pregnancy for prevention of pre-eclampsia and its complications.\u201d Publication: November 3, 2018; reiterated in WHO 2025 maternal-health compilation. https://fctc.who.int/resources/publications/i/item/9789241550451",
+              "url": "https://fctc.who.int/resources/publications/i/item/9789241550451",
+              "source_locator": "word/document.xml:p32",
+              "verification_status": "unverified"
+            },
+            {
+              "citation_id": "NUTR-PREECLAMPSIA-001:NIH",
+              "original_label": "NIH",
+              "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. \u201cDietary Supplements and Life Stages: Pregnancy,\u201d health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "source_locator": "word/document.xml:p34",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "authoritative_prediction": {
+          "prediction_id": "PRED_PG00001_V05_preeclampsia",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "visit_id": "PG00001_V05",
+          "pregnancy_id": "PG00001",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "model_version": "MOCK_NO_TRAINED_NN_v1",
+          "preprocessing_version": "MOCK_none_v1",
+          "calibration_version": "MOCK_uncalibrated",
+          "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+          "outcome_name": "preeclampsia",
+          "predicted_probability": "0.0607008107",
+          "risk_category": "Low",
+          "prediction_status": "scored",
+          "prediction_timestamp": "2023-07-16T09:40:02Z",
+          "feature_cutoff_at": "2023-07-16T09:40:00Z",
+          "gestational_age_days": 196,
+          "status_reason": null,
+          "prediction_source": "synthetic_mock",
+          "is_synthetic": true,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "base_value_logit": "-1.65",
+          "other_features_contribution_logit": "-0.10745",
+          "model_input_features": [
+            "prepregnancy_bmi",
+            "maternal_age_years",
+            "gestational_age_days",
+            "systolic_bp_mm_hg",
+            "diastolic_bp_mm_hg",
+            "systolic_bp_change_mm_hg",
+            "chronic_hypertension",
+            "prior_preeclampsia",
+            "urine_protein_creatinine_ratio",
+            "platelet_count",
+            "serum_creatinine",
+            "gestational_hypertension_known"
+          ],
+          "top_5_shap": [
+            {
+              "prediction_id": "PRED_PG00001_V05_preeclampsia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "preeclampsia",
+              "rank": 1,
+              "feature_name": "systolic_bp_mm_hg",
+              "feature_value": "102.2",
+              "shap_value": "-0.441",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_preeclampsia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "preeclampsia",
+              "rank": 2,
+              "feature_name": "diastolic_bp_mm_hg",
+              "feature_value": "63.0",
+              "shap_value": "-0.175",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_preeclampsia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "preeclampsia",
+              "rank": 3,
+              "feature_name": "gestational_age_days",
+              "feature_value": 196,
+              "shap_value": "-0.168",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_preeclampsia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "preeclampsia",
+              "rank": 4,
+              "feature_name": "systolic_bp_change_mm_hg",
+              "feature_value": "-6.0",
+              "shap_value": "-0.12",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_preeclampsia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "preeclampsia",
+              "rank": 5,
+              "feature_name": "platelet_count",
+              "feature_value": "275.909",
+              "shap_value": "-0.077727",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            }
+          ]
+        },
+        "message": "Validated general education.",
+        "execution": {
+          "tool_calls": 1,
+          "model_calls": 2,
+          "input_tokens": 20,
+          "output_tokens": 10,
+          "latency_ms": 10.284999996656552,
+          "failure_codes": [],
+          "sdk_guardrail_checked": true,
+          "application_validation_checked": true
+        },
+        "is_synthetic": true
+      },
+      "clinical_reviews": [
+        {
+          "review": {
+            "review_id": "52432ffc-6aa8-40d4-b28a-383cb6d9078a",
+            "visit_id": "PG00001_V05",
+            "prediction_run_id": "RUN_PG00001_V05",
+            "reviewed_component": "risk",
+            "payload_sha256": "ffae83d0002e5aa1fa848f5556fa0f6bac76c70ba220e64dfb8c01b9e943b098",
+            "status": "passed",
+            "findings": [],
+            "human_review_required": false,
+            "model_version": "offline-scripted-v1",
+            "review_policy_version": "clinical-review-v1"
+          },
+          "execution": {
+            "tool_calls": 1,
+            "model_calls": 2,
+            "input_tokens": 20,
+            "output_tokens": 10,
+            "latency_ms": 3.475375007838011,
+            "failure_codes": [],
+            "sdk_guardrail_checked": true,
+            "application_validation_checked": true
+          },
+          "failure_code": null
+        },
+        {
+          "review": {
+            "review_id": "f0d76511-798e-449f-9066-b87bbe903ad1",
+            "visit_id": "PG00001_V05",
+            "prediction_run_id": "RUN_PG00001_V05",
+            "reviewed_component": "nutrition",
+            "payload_sha256": "ff8803895b458a54946cc4edd24392cc09ab68d334db49936e40c368d6dfc57f",
+            "status": "passed",
+            "findings": [],
+            "human_review_required": false,
+            "model_version": "offline-scripted-v1",
+            "review_policy_version": "clinical-review-v1"
+          },
+          "execution": {
+            "tool_calls": 1,
+            "model_calls": 2,
+            "input_tokens": 20,
+            "output_tokens": 10,
+            "latency_ms": 3.5176250094082206,
+            "failure_codes": [],
+            "sdk_guardrail_checked": true,
+            "application_validation_checked": true
+          },
+          "failure_code": null
+        }
+      ],
+      "release_decisions": [
+        {
+          "component": "risk",
+          "released": true,
+          "reason": "released",
+          "policy_version": "release-v1",
+          "exercise_only": false
+        },
+        {
+          "component": "nutrition",
+          "released": true,
+          "reason": "released",
+          "policy_version": "release-v1",
+          "exercise_only": true
+        }
+      ]
+    },
+    "emergency_cesarean": {
+      "status": "completed",
+      "nutrition": {
+        "status": "education",
+        "output": {
+          "source_policy": "demo",
+          "exercise_policy_version": "nutrition-exercise-v1",
+          "visit_id": "PG00001_V05",
+          "selected_diagnosis": "emergency_cesarean",
+          "clinical_context": "predicted_risk",
+          "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "document_id": "NUTR-EMERGENCY_CESAREAN-001",
+          "source_version": "v0.1",
+          "approval_scope": "clinical",
+          "status": "education",
+          "abstention_reason": null,
+          "narrative": "EXERCISE ONLY \u2014 not clinically validated. Sources are clinically unapproved; citations have not been independently verified. Not personalized clinical treatment.\nThe selected outcome represents predicted risk, not a confirmed diagnosis. General nutrition education for provider review; not personalized treatment.\nSupport maternal nutritional status  Review nutrition quality and access to adequate protein, iron-containing foods, folate and other needed micronutrients; refer for nutrition assessment when anemia, diabetes, or insufficient intake is present. [NIH, ERAS]",
+          "recommendations": [
+            {
+              "recommendation_id": "NUTR-EMERGENCY_CESAREAN-001:R01",
+              "text": "Support maternal nutritional status  Review nutrition quality and access to adequate protein, iron-containing foods, folate and other needed micronutrients; refer for nutrition assessment when anemia, diabetes, or insufficient intake is present. [NIH, ERAS]",
+              "document_id": "NUTR-EMERGENCY_CESAREAN-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p15",
+              "citation_ids": [
+                "NUTR-EMERGENCY_CESAREAN-001:NIH",
+                "NUTR-EMERGENCY_CESAREAN-001:ERAS"
+              ],
+              "evidence_characterization": "Evidence characterization: General prenatal/perioperative supportive guidance",
+              "education_only": true
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "NUTR-EMERGENCY_CESAREAN-001:ERAS",
+              "original_label": "ERAS",
+              "bibliographic_text": "[ERAS] Wilson RD et al. \u201cGuidelines for antenatal and preoperative care in cesarean delivery: Enhanced Recovery After Surgery Society recommendations (part 1)\u20142025 update.\u201d American Journal of Obstetrics and Gynecology. Publication: Online April 2025; journal issue January 2026. https://doi.org/10.1016/j.ajog.2025.01.014",
+              "url": "https://doi.org/10.1016/j.ajog.2025.01.014",
+              "source_locator": "word/document.xml:p32",
+              "verification_status": "unverified"
+            },
+            {
+              "citation_id": "NUTR-EMERGENCY_CESAREAN-001:NIH",
+              "original_label": "NIH",
+              "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. \u201cDietary Supplements and Life Stages: Pregnancy,\u201d health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "source_locator": "word/document.xml:p33",
+              "verification_status": "unverified"
+            }
+          ],
+          "missing_evidence_warnings": [
+            "synthetic_prediction_context",
+            "general_education_not_personalized_treatment",
+            "patient_specific_applicability_requires_provider_review",
+            "predicted_risk_is_not_a_diagnosis",
+            "exercise_only_not_clinically_validated",
+            "citations_externally_unverified",
+            "exercise_applicability_not_clinically_reviewed",
+            "original_source_clinically_unapproved"
+          ],
+          "conditions_requiring_provider_review": [
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S1",
+              "text": "Never assert that a dietary intervention will prevent emergency cesarean delivery or change an emergency delivery decision.",
+              "source_locator": "word/document.xml:p24"
+            },
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S2",
+              "text": "Do not advise eating, drinking, fasting, or carbohydrate loading when labor, anesthesia, or urgent surgery may be imminent; follow bedside clinical orders.",
+              "source_locator": "word/document.xml:p25"
+            },
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S3",
+              "text": "Elective preoperative carbohydrate beverages may be inappropriate with diabetes or other contraindications and are not an emergency protocol.",
+              "source_locator": "word/document.xml:p26"
+            },
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S4",
+              "text": "Do not delay urgent obstetric or anesthetic care for nutrition assessment.",
+              "source_locator": "word/document.xml:p27"
+            },
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S5",
+              "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+              "source_locator": "word/document.xml:p30"
+            }
+          ],
+          "guidance_type": "general_education_not_personalized_treatment",
+          "is_synthetic": true
+        },
+        "route": {
+          "source_policy": "demo",
+          "exercise_policy_version": "nutrition-exercise-v1",
+          "visit_id": "PG00001_V05",
+          "selected_diagnosis": "emergency_cesarean",
+          "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "clinical_context": "predicted_risk",
+          "prediction_status": "scored",
+          "masking_reason": null,
+          "policy_version": "explicit-selection-v1",
+          "knowledge_base_version": "nutrition-docx-import-v1",
+          "approval_scope": "clinical",
+          "document_id": "NUTR-EMERGENCY_CESAREAN-001",
+          "source_version": "v0.1",
+          "approval_status": "unapproved",
+          "abstention_reason": null,
+          "warnings": [
+            "synthetic_prediction_context",
+            "general_education_not_personalized_treatment",
+            "patient_specific_applicability_requires_provider_review",
+            "predicted_risk_is_not_a_diagnosis",
+            "exercise_only_not_clinically_validated",
+            "citations_externally_unverified",
+            "exercise_applicability_not_clinically_reviewed",
+            "original_source_clinically_unapproved"
+          ],
+          "review_conditions": [
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S1",
+              "text": "Never assert that a dietary intervention will prevent emergency cesarean delivery or change an emergency delivery decision.",
+              "source_locator": "word/document.xml:p24"
+            },
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S2",
+              "text": "Do not advise eating, drinking, fasting, or carbohydrate loading when labor, anesthesia, or urgent surgery may be imminent; follow bedside clinical orders.",
+              "source_locator": "word/document.xml:p25"
+            },
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S3",
+              "text": "Elective preoperative carbohydrate beverages may be inappropriate with diabetes or other contraindications and are not an emergency protocol.",
+              "source_locator": "word/document.xml:p26"
+            },
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S4",
+              "text": "Do not delay urgent obstetric or anesthetic care for nutrition assessment.",
+              "source_locator": "word/document.xml:p27"
+            },
+            {
+              "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S5",
+              "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+              "source_locator": "word/document.xml:p30"
+            }
+          ],
+          "recommendations": [
+            {
+              "recommendation_id": "NUTR-EMERGENCY_CESAREAN-001:R01",
+              "text": "Support maternal nutritional status  Review nutrition quality and access to adequate protein, iron-containing foods, folate and other needed micronutrients; refer for nutrition assessment when anemia, diabetes, or insufficient intake is present. [NIH, ERAS]",
+              "document_id": "NUTR-EMERGENCY_CESAREAN-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p15",
+              "citation_ids": [
+                "NUTR-EMERGENCY_CESAREAN-001:NIH",
+                "NUTR-EMERGENCY_CESAREAN-001:ERAS"
+              ],
+              "evidence_characterization": "Evidence characterization: General prenatal/perioperative supportive guidance",
+              "education_only": true
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "NUTR-EMERGENCY_CESAREAN-001:ERAS",
+              "original_label": "ERAS",
+              "bibliographic_text": "[ERAS] Wilson RD et al. \u201cGuidelines for antenatal and preoperative care in cesarean delivery: Enhanced Recovery After Surgery Society recommendations (part 1)\u20142025 update.\u201d American Journal of Obstetrics and Gynecology. Publication: Online April 2025; journal issue January 2026. https://doi.org/10.1016/j.ajog.2025.01.014",
+              "url": "https://doi.org/10.1016/j.ajog.2025.01.014",
+              "source_locator": "word/document.xml:p32",
+              "verification_status": "unverified"
+            },
+            {
+              "citation_id": "NUTR-EMERGENCY_CESAREAN-001:NIH",
+              "original_label": "NIH",
+              "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. \u201cDietary Supplements and Life Stages: Pregnancy,\u201d health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "source_locator": "word/document.xml:p33",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "authoritative_prediction": {
+          "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "visit_id": "PG00001_V05",
+          "pregnancy_id": "PG00001",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "model_version": "MOCK_NO_TRAINED_NN_v1",
+          "preprocessing_version": "MOCK_none_v1",
+          "calibration_version": "MOCK_uncalibrated",
+          "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+          "outcome_name": "emergency_cesarean",
+          "predicted_probability": "0.1142896462",
+          "risk_category": "Low",
+          "prediction_status": "scored",
+          "prediction_timestamp": "2023-07-16T09:40:02Z",
+          "feature_cutoff_at": "2023-07-16T09:40:00Z",
+          "gestational_age_days": 196,
+          "status_reason": null,
+          "prediction_source": "synthetic_mock",
+          "is_synthetic": true,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "base_value_logit": "-1.55",
+          "other_features_contribution_logit": "-0.153004",
+          "model_input_features": [
+            "prepregnancy_bmi",
+            "maternal_age_years",
+            "gestational_age_days",
+            "prior_cesarean",
+            "parity",
+            "fetal_presentation",
+            "estimated_fetal_weight_percentile",
+            "systolic_bp_mm_hg",
+            "gdm_known",
+            "preeclampsia_known",
+            "gestational_weight_gain_kg"
+          ],
+          "top_5_shap": [
+            {
+              "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "emergency_cesarean",
+              "rank": 1,
+              "feature_name": "gestational_age_days",
+              "feature_value": 196,
+              "shap_value": "-0.168",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "emergency_cesarean",
+              "rank": 2,
+              "feature_name": "parity",
+              "feature_value": 0,
+              "shap_value": "0.12",
+              "shap_scale": "log_odds",
+              "direction": "increases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "emergency_cesarean",
+              "rank": 3,
+              "feature_name": "systolic_bp_mm_hg",
+              "feature_value": "102.2",
+              "shap_value": "-0.1176",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "emergency_cesarean",
+              "rank": 4,
+              "feature_name": "fetal_presentation",
+              "feature_value": "cephalic",
+              "shap_value": "-0.1",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_emergency_cesarean",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "emergency_cesarean",
+              "rank": 5,
+              "feature_name": "gestational_weight_gain_kg",
+              "feature_value": "3.838",
+              "shap_value": "-0.07905",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            }
+          ]
+        },
+        "message": "Validated general education.",
+        "execution": {
+          "tool_calls": 1,
+          "model_calls": 2,
+          "input_tokens": 20,
+          "output_tokens": 10,
+          "latency_ms": 10.159750003367662,
+          "failure_codes": [],
+          "sdk_guardrail_checked": true,
+          "application_validation_checked": true
+        },
+        "is_synthetic": true
+      },
+      "clinical_reviews": [
+        {
+          "review": {
+            "review_id": "de9a8ee9-e887-4c35-941b-a377915e1bba",
+            "visit_id": "PG00001_V05",
+            "prediction_run_id": "RUN_PG00001_V05",
+            "reviewed_component": "risk",
+            "payload_sha256": "ff3c89959638c29aa17239f91bae44ccea67cd559d47ee42c40b31e0e07c32d9",
+            "status": "passed",
+            "findings": [],
+            "human_review_required": false,
+            "model_version": "offline-scripted-v1",
+            "review_policy_version": "clinical-review-v1"
+          },
+          "execution": {
+            "tool_calls": 1,
+            "model_calls": 2,
+            "input_tokens": 20,
+            "output_tokens": 10,
+            "latency_ms": 3.582124976674095,
+            "failure_codes": [],
+            "sdk_guardrail_checked": true,
+            "application_validation_checked": true
+          },
+          "failure_code": null
+        },
+        {
+          "review": {
+            "review_id": "c5de9165-5c3c-4e63-8737-acffd29f5044",
+            "visit_id": "PG00001_V05",
+            "prediction_run_id": "RUN_PG00001_V05",
+            "reviewed_component": "nutrition",
+            "payload_sha256": "7a7a89d9edcced70f0f45e91b853afe89a1d9747ab3779f4e86d93a7524daeeb",
+            "status": "passed",
+            "findings": [],
+            "human_review_required": false,
+            "model_version": "offline-scripted-v1",
+            "review_policy_version": "clinical-review-v1"
+          },
+          "execution": {
+            "tool_calls": 1,
+            "model_calls": 2,
+            "input_tokens": 20,
+            "output_tokens": 10,
+            "latency_ms": 3.712500008987263,
+            "failure_codes": [],
+            "sdk_guardrail_checked": true,
+            "application_validation_checked": true
+          },
+          "failure_code": null
+        }
+      ],
+      "release_decisions": [
+        {
+          "component": "risk",
+          "released": true,
+          "reason": "released",
+          "policy_version": "release-v1",
+          "exercise_only": false
+        },
+        {
+          "component": "nutrition",
+          "released": true,
+          "reason": "released",
+          "policy_version": "release-v1",
+          "exercise_only": true
+        }
+      ]
+    },
+    "lga_macrosomia": {
+      "status": "completed",
+      "nutrition": {
+        "status": "education",
+        "output": {
+          "source_policy": "demo",
+          "exercise_policy_version": "nutrition-exercise-v1",
+          "visit_id": "PG00001_V05",
+          "selected_diagnosis": "lga_macrosomia",
+          "clinical_context": "predicted_risk",
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "document_id": "NUTR-LGA_MACROSOMIA-001",
+          "source_version": "v0.1",
+          "approval_scope": "clinical",
+          "status": "education",
+          "abstention_reason": null,
+          "narrative": "EXERCISE ONLY \u2014 not clinically validated. Sources are clinically unapproved; citations have not been independently verified. Not personalized clinical treatment.\nThe selected outcome represents predicted risk, not a confirmed diagnosis. General nutrition education for provider review; not personalized treatment.\nMaintain nutrient adequacy  Encourage nutrient-dense whole foods, produce, legumes, whole grains, healthy fats and adequate protein. Avoid crash diets or attempts to restrict fetal growth. [ADA, NIH]",
+          "recommendations": [
+            {
+              "recommendation_id": "NUTR-LGA_MACROSOMIA-001:R03",
+              "text": "Maintain nutrient adequacy  Encourage nutrient-dense whole foods, produce, legumes, whole grains, healthy fats and adequate protein. Avoid crash diets or attempts to restrict fetal growth. [ADA, NIH]",
+              "document_id": "NUTR-LGA_MACROSOMIA-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p19",
+              "citation_ids": [
+                "NUTR-LGA_MACROSOMIA-001:ADA",
+                "NUTR-LGA_MACROSOMIA-001:NIH"
+              ],
+              "evidence_characterization": "Evidence characterization: Supportive prenatal guidance",
+              "education_only": true
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "NUTR-LGA_MACROSOMIA-001:ADA",
+              "original_label": "ADA",
+              "bibliographic_text": "[ADA] American Diabetes Association Professional Practice Committee. \u201c15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes\u20142026.\u201d Diabetes Care, 2026. Publication: 2026. https://doi.org/10.2337/dc26-s015",
+              "url": "https://doi.org/10.2337/dc26-s015",
+              "source_locator": "word/document.xml:p33",
+              "verification_status": "unverified"
+            },
+            {
+              "citation_id": "NUTR-LGA_MACROSOMIA-001:NIH",
+              "original_label": "NIH",
+              "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. \u201cDietary Supplements and Life Stages: Pregnancy,\u201d health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "source_locator": "word/document.xml:p35",
+              "verification_status": "unverified"
+            }
+          ],
+          "missing_evidence_warnings": [
+            "synthetic_prediction_context",
+            "general_education_not_personalized_treatment",
+            "patient_specific_applicability_requires_provider_review",
+            "predicted_risk_is_not_a_diagnosis",
+            "exercise_only_not_clinically_validated",
+            "citations_externally_unverified",
+            "exercise_applicability_not_clinically_reviewed",
+            "original_source_clinically_unapproved"
+          ],
+          "conditions_requiring_provider_review": [
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S1",
+              "text": "Do not prescribe energy deficits, fasting, ketogenic diets, or weight-loss programs solely to reduce predicted macrosomia risk.",
+              "source_locator": "word/document.xml:p24"
+            },
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S2",
+              "text": "Do not claim a specific meal, nutrient, or amount of carbohydrate can reliably prevent LGA/macrosomia.",
+              "source_locator": "word/document.xml:p25"
+            },
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S3",
+              "text": "Weight-gain ranges must be contextualized for BMI, pregnancy plurality and trajectory; avoid stigma or rigid cutoffs.",
+              "source_locator": "word/document.xml:p26"
+            },
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S4",
+              "text": "Do not infer need for cesarean delivery or change birth planning from nutrition guidance or an ML probability.",
+              "source_locator": "word/document.xml:p27"
+            },
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S5",
+              "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+              "source_locator": "word/document.xml:p30"
+            }
+          ],
+          "guidance_type": "general_education_not_personalized_treatment",
+          "is_synthetic": true
+        },
+        "route": {
+          "source_policy": "demo",
+          "exercise_policy_version": "nutrition-exercise-v1",
+          "visit_id": "PG00001_V05",
+          "selected_diagnosis": "lga_macrosomia",
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "clinical_context": "predicted_risk",
+          "prediction_status": "scored",
+          "masking_reason": null,
+          "policy_version": "explicit-selection-v1",
+          "knowledge_base_version": "nutrition-docx-import-v1",
+          "approval_scope": "clinical",
+          "document_id": "NUTR-LGA_MACROSOMIA-001",
+          "source_version": "v0.1",
+          "approval_status": "unapproved",
+          "abstention_reason": null,
+          "warnings": [
+            "synthetic_prediction_context",
+            "general_education_not_personalized_treatment",
+            "patient_specific_applicability_requires_provider_review",
+            "predicted_risk_is_not_a_diagnosis",
+            "exercise_only_not_clinically_validated",
+            "citations_externally_unverified",
+            "exercise_applicability_not_clinically_reviewed",
+            "original_source_clinically_unapproved"
+          ],
+          "review_conditions": [
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S1",
+              "text": "Do not prescribe energy deficits, fasting, ketogenic diets, or weight-loss programs solely to reduce predicted macrosomia risk.",
+              "source_locator": "word/document.xml:p24"
+            },
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S2",
+              "text": "Do not claim a specific meal, nutrient, or amount of carbohydrate can reliably prevent LGA/macrosomia.",
+              "source_locator": "word/document.xml:p25"
+            },
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S3",
+              "text": "Weight-gain ranges must be contextualized for BMI, pregnancy plurality and trajectory; avoid stigma or rigid cutoffs.",
+              "source_locator": "word/document.xml:p26"
+            },
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S4",
+              "text": "Do not infer need for cesarean delivery or change birth planning from nutrition guidance or an ML probability.",
+              "source_locator": "word/document.xml:p27"
+            },
+            {
+              "restriction_id": "NUTR-LGA_MACROSOMIA-001:S5",
+              "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+              "source_locator": "word/document.xml:p30"
+            }
+          ],
+          "recommendations": [
+            {
+              "recommendation_id": "NUTR-LGA_MACROSOMIA-001:R03",
+              "text": "Maintain nutrient adequacy  Encourage nutrient-dense whole foods, produce, legumes, whole grains, healthy fats and adequate protein. Avoid crash diets or attempts to restrict fetal growth. [ADA, NIH]",
+              "document_id": "NUTR-LGA_MACROSOMIA-001",
+              "source_version": "v0.1",
+              "source_locator": "word/document.xml:p19",
+              "citation_ids": [
+                "NUTR-LGA_MACROSOMIA-001:ADA",
+                "NUTR-LGA_MACROSOMIA-001:NIH"
+              ],
+              "evidence_characterization": "Evidence characterization: Supportive prenatal guidance",
+              "education_only": true
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "NUTR-LGA_MACROSOMIA-001:ADA",
+              "original_label": "ADA",
+              "bibliographic_text": "[ADA] American Diabetes Association Professional Practice Committee. \u201c15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes\u20142026.\u201d Diabetes Care, 2026. Publication: 2026. https://doi.org/10.2337/dc26-s015",
+              "url": "https://doi.org/10.2337/dc26-s015",
+              "source_locator": "word/document.xml:p33",
+              "verification_status": "unverified"
+            },
+            {
+              "citation_id": "NUTR-LGA_MACROSOMIA-001:NIH",
+              "original_label": "NIH",
+              "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. \u201cDietary Supplements and Life Stages: Pregnancy,\u201d health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+              "source_locator": "word/document.xml:p35",
+              "verification_status": "unverified"
+            }
+          ]
+        },
+        "authoritative_prediction": {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "prediction_run_id": "RUN_PG00001_V05",
+          "visit_id": "PG00001_V05",
+          "pregnancy_id": "PG00001",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "model_version": "MOCK_NO_TRAINED_NN_v1",
+          "preprocessing_version": "MOCK_none_v1",
+          "calibration_version": "MOCK_uncalibrated",
+          "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+          "outcome_name": "lga_macrosomia",
+          "predicted_probability": "0.0895662956",
+          "risk_category": "Low",
+          "prediction_status": "scored",
+          "prediction_timestamp": "2023-07-16T09:40:02Z",
+          "feature_cutoff_at": "2023-07-16T09:40:00Z",
+          "gestational_age_days": 196,
+          "status_reason": null,
+          "prediction_source": "synthetic_mock",
+          "is_synthetic": true,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "base_value_logit": "-1.7",
+          "other_features_contribution_logit": "-0.014102",
+          "model_input_features": [
+            "prepregnancy_bmi",
+            "maternal_age_years",
+            "gestational_age_days",
+            "estimated_fetal_weight_percentile",
+            "abdominal_circumference_percentile",
+            "fasting_glucose",
+            "gestational_weight_gain_kg",
+            "prior_macrosomic_infant",
+            "gdm_known",
+            "pregestational_diabetes"
+          ],
+          "top_5_shap": [
+            {
+              "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "lga_macrosomia",
+              "rank": 1,
+              "feature_name": "gestational_weight_gain_kg",
+              "feature_value": "3.838",
+              "shap_value": "-0.18972",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "lga_macrosomia",
+              "rank": 2,
+              "feature_name": "gestational_age_days",
+              "feature_value": 196,
+              "shap_value": "-0.168",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "lga_macrosomia",
+              "rank": 3,
+              "feature_name": "estimated_fetal_weight_percentile",
+              "feature_value": "46.964",
+              "shap_value": "-0.13662",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "lga_macrosomia",
+              "rank": 4,
+              "feature_name": "prepregnancy_bmi",
+              "feature_value": "28.9",
+              "shap_value": "-0.0605",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            },
+            {
+              "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+              "feature_snapshot_id": "SNAP_PG00001_V05",
+              "outcome_name": "lga_macrosomia",
+              "rank": 5,
+              "feature_name": "maternal_age_years",
+              "feature_value": "28",
+              "shap_value": "-0.05",
+              "shap_scale": "log_odds",
+              "direction": "decreases",
+              "used_mock_imputation": false,
+              "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+              "is_synthetic": true
+            }
+          ]
+        },
+        "message": "Validated general education.",
+        "execution": {
+          "tool_calls": 1,
+          "model_calls": 2,
+          "input_tokens": 20,
+          "output_tokens": 10,
+          "latency_ms": 9.971791005227715,
+          "failure_codes": [],
+          "sdk_guardrail_checked": true,
+          "application_validation_checked": true
+        },
+        "is_synthetic": true
+      },
+      "clinical_reviews": [
+        {
+          "review": {
+            "review_id": "bb1c6aba-ee52-4fdf-8ab4-5a97d4d85e1d",
+            "visit_id": "PG00001_V05",
+            "prediction_run_id": "RUN_PG00001_V05",
+            "reviewed_component": "risk",
+            "payload_sha256": "aff08e9188f386be33e37635fbbf11a12730b1a20793db139e58e15fa13b2de4",
+            "status": "passed",
+            "findings": [],
+            "human_review_required": false,
+            "model_version": "offline-scripted-v1",
+            "review_policy_version": "clinical-review-v1"
+          },
+          "execution": {
+            "tool_calls": 1,
+            "model_calls": 2,
+            "input_tokens": 20,
+            "output_tokens": 10,
+            "latency_ms": 3.44512501033023,
+            "failure_codes": [],
+            "sdk_guardrail_checked": true,
+            "application_validation_checked": true
+          },
+          "failure_code": null
+        },
+        {
+          "review": {
+            "review_id": "2517e9ff-a4c9-48b8-95fd-07cdba1926b2",
+            "visit_id": "PG00001_V05",
+            "prediction_run_id": "RUN_PG00001_V05",
+            "reviewed_component": "nutrition",
+            "payload_sha256": "37acd77fbd98715e61e8b4f1aa746c814f1f584ca9045b3a05f4e717ed6b3fac",
+            "status": "passed",
+            "findings": [],
+            "human_review_required": false,
+            "model_version": "offline-scripted-v1",
+            "review_policy_version": "clinical-review-v1"
+          },
+          "execution": {
+            "tool_calls": 1,
+            "model_calls": 2,
+            "input_tokens": 20,
+            "output_tokens": 10,
+            "latency_ms": 3.4095410082954913,
+            "failure_codes": [],
+            "sdk_guardrail_checked": true,
+            "application_validation_checked": true
+          },
+          "failure_code": null
+        }
+      ],
+      "release_decisions": [
+        {
+          "component": "risk",
+          "released": true,
+          "reason": "released",
+          "policy_version": "release-v1",
+          "exercise_only": false
+        },
+        {
+          "component": "nutrition",
+          "released": true,
+          "reason": "released",
+          "policy_version": "release-v1",
+          "exercise_only": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Maternity: local preflight (NO API)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "maternal_risk_ai.live_agents",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "args": [
+        "--preflight",
+        "--mode",
+        "orchestrator",
+        "--visit-id",
+        "PG00001_V05",
+        "--outcome",
+        "gdm"
+      ],
+      "justMyCode": true
+    },
+    {
+      "name": "Maternity: risk latency preflight (NO API)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "maternal_risk_ai.live_agents",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "args": [
+        "--preflight",
+        "--mode",
+        "risk",
+        "--visit-id",
+        "PG00001_V05",
+        "--outcome",
+        "gdm"
+      ],
+      "justMyCode": true,
+      "env": {
+        "DEVELOPER_DIAGNOSTICS_ENABLED": "true",
+        "OPENAI_AGENTS_DISABLE_TRACING": "1",
+        "OPENAI_AGENTS_DONT_LOG_MODEL_DATA": "true",
+        "OPENAI_AGENTS_DONT_LOG_TOOL_DATA": "true"
+      }
+    },
+    {
+      "name": "Maternity: PAID opt-in risk",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "maternal_risk_ai.live_agents",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "args": [
+        "--live",
+        "--mode",
+        "risk",
+        "--visit-id",
+        "PG00001_V05",
+        "--outcome",
+        "gdm"
+      ],
+      "justMyCode": true,
+      "env": {
+        "DEVELOPER_DIAGNOSTICS_ENABLED": "true",
+        "OPENAI_AGENTS_DISABLE_TRACING": "1",
+        "OPENAI_AGENTS_DONT_LOG_MODEL_DATA": "true",
+        "OPENAI_AGENTS_DONT_LOG_TOOL_DATA": "true"
+      }
+    },
+    {
+      "name": "Maternity: PAID opt-in nutrition",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "maternal_risk_ai.live_agents",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "args": [
+        "--live",
+        "--mode",
+        "nutrition",
+        "--visit-id",
+        "PG00001_V05",
+        "--outcome",
+        "gdm"
+      ],
+      "justMyCode": true
+    },
+    {
+      "name": "Maternity: PAID opt-in review",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "maternal_risk_ai.live_agents",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "args": [
+        "--live",
+        "--mode",
+        "review",
+        "--visit-id",
+        "PG00001_V05",
+        "--outcome",
+        "gdm"
+      ],
+      "justMyCode": true
+    },
+    {
+      "name": "Maternity: PAID opt-in orchestrator",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "maternal_risk_ai.live_agents",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "args": [
+        "--live",
+        "--mode",
+        "orchestrator",
+        "--visit-id",
+        "PG00001_V05",
+        "--outcome",
+        "gdm"
+      ],
+      "justMyCode": true
+    },
+    {
+      "name": "Maternity: Provider Dashboard",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "args": [
+        "run",
+        "apps/provider_app/app.py",
+        "--server.address",
+        "127.0.0.1",
+        "--server.port",
+        "8501",
+        "--server.headless",
+        "true",
+        "--browser.gatherUsageStats",
+        "false"
+      ],
+      "justMyCode": true
+    },
+    {
+      "name": "Maternity: Provider Dashboard (Developer Diagnostics)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "args": [
+        "run",
+        "apps/provider_app/app.py",
+        "--server.address",
+        "127.0.0.1",
+        "--server.port",
+        "8501",
+        "--server.headless",
+        "true",
+        "--browser.gatherUsageStats",
+        "false"
+      ],
+      "justMyCode": true,
+      "env": {
+        "DEVELOPER_DIAGNOSTICS_ENABLED": "true",
+        "OPENAI_AGENTS_DISABLE_TRACING": "1",
+        "OPENAI_AGENTS_DONT_LOG_MODEL_DATA": "true",
+        "OPENAI_AGENTS_DONT_LOG_TOOL_DATA": "true"
+      }
+    },
+    {
+      "name": "Maternity: Provider Dashboard (Presentation)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "args": [
+        "run",
+        "apps/provider_app/app.py",
+        "--server.address",
+        "127.0.0.1",
+        "--server.port",
+        "8501",
+        "--server.headless",
+        "true",
+        "--browser.gatherUsageStats",
+        "false"
+      ],
+      "justMyCode": true,
+      "env": {
+        "DEVELOPER_DIAGNOSTICS_ENABLED": "true",
+        "OPENAI_AGENTS_DISABLE_TRACING": "1",
+        "OPENAI_AGENTS_DONT_LOG_MODEL_DATA": "true",
+        "OPENAI_AGENTS_DONT_LOG_TOOL_DATA": "true",
+        "PRESENTATION_MODE_ENABLED": "true"
+      }
+    }
+  ]
+}

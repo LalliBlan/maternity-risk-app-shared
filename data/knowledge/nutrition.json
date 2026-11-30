@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "knowledge_base_version": "nutrition-docx-import-v1",
+  "ingestion_date": "2026-11-19",
+  "sources": [
+    {
+      "document_id": "NUTR-GDM-001",
+      "diagnosis": "gdm",
+      "title": "Gestational Diabetes Mellitus",
+      "source_version": "v0.1",
+      "source_path": "docs/GDM_Nutrition_Reference.docx",
+      "source_sha256": "495813c891a07f241cc0c772194813afc01b13ccb064a7dd46b48d028fd2af28",
+      "source_prepared_date": "2026-11-16",
+      "original_review_status": "Literature-grounded draft; pending obstetric and RDN sign-off",
+      "clinical_scope": "Nutrition counseling to support glycemic management after GDM diagnosis or in pregnancies at elevated GDM risk; applies to prenatal clinician education, not automated prescribing. Preventive advice and treatment advice must be labeled separately.",
+      "review_notes": [
+        "Source check completed: November 16, 2026. This is an evidence-informed synthesis, not a systematic review or a clinician-approved institutional guideline. Review pending: obstetric specialist, RDN, patient-safety reviewer, and local clinical governance. Check for guideline updates and source access before deployment. No source has been assigned an independent GRADE score by this project.",
+        "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+        "Research prototype reference only. Draft for qualified obstetric and registered dietitian review. Not patient-specific advice; not approved for autonomous clinical decision-making.",
+        "Review state: DRAFT / NOT CLINICALLY APPROVED. Suggested refresh: at least annually and when a relevant society guideline changes. Source links should be tested during ingestion."
+      ],
+      "recommendations": [
+        {
+          "recommendation_id": "NUTR-GDM-001:R01",
+          "text": "Nutrition assessment and referral  Refer for individualized medical nutrition therapy with an RDN familiar with gestational diabetes; assess dietary intake, food access, culture, medications, glucose patterns, BMI, and gestational age. [ADA, ADAtool]",
+          "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+          "source_locator": "word/document.xml:p15",
+          "citation_ids": [
+            "NUTR-GDM-001:ADA",
+            "NUTR-GDM-001:ADAtool"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-GDM-001:R02",
+          "text": "Carbohydrate quality and consistency  Favor vegetables, legumes, whole grains, fruit in individualized portions, and fiber-rich carbohydrate sources; distribute carbohydrate intake across meals/snacks based on glucose readings and medication timing rather than imposing a universal meal plan. [ADA]",
+          "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+          "source_locator": "word/document.xml:p17",
+          "citation_ids": [
+            "NUTR-GDM-001:ADA"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-GDM-001:R03",
+          "text": "Nutritional adequacy  Preserve adequate energy and fetal nutrition. ADA references pregnancy dietary intakes of at least 175 g carbohydrate/day, 71 g protein/day, and 28 g fiber/day; these are population reference intakes, not an automatically generated prescription. [ADA]",
+          "evidence_characterization": "Evidence characterization: Established reference guidance",
+          "source_locator": "word/document.xml:p19",
+          "citation_ids": [
+            "NUTR-GDM-001:ADA"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-GDM-001:R04",
+          "text": "Fats and beverage choices  Prefer unsaturated fats, nuts/seeds, and pregnancy-safe fish or other lean proteins; limit sugar-sweetened beverages, highly processed foods, trans fats, and excess saturated fat. [ADA]",
+          "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+          "source_locator": "word/document.xml:p21",
+          "citation_ids": [
+            "NUTR-GDM-001:ADA"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-GDM-001:R05",
+          "text": "Monitoring and escalation  Use dietitian-supervised meal plans together with clinician-directed glucose monitoring; nutrition alone is not always sufficient, and timely medication treatment may be necessary. [ADA, ADAtool]",
+          "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+          "source_locator": "word/document.xml:p23",
+          "citation_ids": [
+            "NUTR-GDM-001:ADA",
+            "NUTR-GDM-001:ADAtool"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "NUTR-GDM-001:ADA",
+          "original_label": "ADA",
+          "bibliographic_text": "[ADA] American Diabetes Association Professional Practice Committee. “15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026.” Diabetes Care, 2026. Publication: 2026. https://doi.org/10.2337/dc26-s015",
+          "url": "https://doi.org/10.2337/dc26-s015",
+          "source_locator": "word/document.xml:p34",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-GDM-001:ADAtool",
+          "original_label": "ADAtool",
+          "bibliographic_text": "[ADAtool] American Diabetes Association. “Gestational Diabetes (GDM) Treatment,” clinician reference, September 2026. Publication: September 2026. https://professional.diabetes.org/sites/dpro/files/2026-09/gdm-treatment-hcp.pdf",
+          "url": "https://professional.diabetes.org/sites/dpro/files/2026-09/gdm-treatment-hcp.pdf",
+          "source_locator": "word/document.xml:p35",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-GDM-001:CDC",
+          "original_label": "CDC",
+          "bibliographic_text": "[CDC] Centers for Disease Control and Prevention. “Weight Gain During Pregnancy.” Publication: May 15, 2024. https://www.cdc.gov/maternal-infant-health/pregnancy-weight/",
+          "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/",
+          "source_locator": "word/document.xml:p36",
+          "verification_status": "unverified"
+        }
+      ],
+      "review_conditions": [
+        {
+          "restriction_id": "NUTR-GDM-001:S1",
+          "text": "Do not recommend ketogenic or highly carbohydrate-restricted diets in pregnancy; do not target weight loss or caloric restriction without individualized obstetric/dietitian assessment.",
+          "source_locator": "word/document.xml:p26"
+        },
+        {
+          "restriction_id": "NUTR-GDM-001:S2",
+          "text": "Do not imply that 175 g/day is an individually optimized carbohydrate target or substitute for glucose-based adjustment.",
+          "source_locator": "word/document.xml:p27"
+        },
+        {
+          "restriction_id": "NUTR-GDM-001:S3",
+          "text": "Do not recommend delaying insulin or changing medication doses; possible hypoglycemia with insulin requires clinician guidance.",
+          "source_locator": "word/document.xml:p28"
+        },
+        {
+          "restriction_id": "NUTR-GDM-001:S4",
+          "text": "Respect nausea, food insecurity, allergies, eating disorders, and other pregnancy comorbidities.",
+          "source_locator": "word/document.xml:p29"
+        },
+        {
+          "restriction_id": "NUTR-GDM-001:S5",
+          "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+          "source_locator": "word/document.xml:p32"
+        }
+      ],
+      "approval": {
+        "status": "unapproved",
+        "scope": "clinical",
+        "reviewers": [],
+        "approved_at": null,
+        "review_due_at": null,
+        "reviewed_content_sha256": null,
+        "permitted_recommendation_ids": [],
+        "applicability_reviewed": false
+      }
+    },
+    {
+      "document_id": "NUTR-PREECLAMPSIA-001",
+      "diagnosis": "preeclampsia",
+      "title": "Preeclampsia",
+      "source_version": "v0.1",
+      "source_path": "docs/PREECLAMPSIA_Nutrition_Reference.docx",
+      "source_sha256": "4f2cb2a6078f47cc7bdedc789adebb94b1185f7f4bf8b02942d5607b3be4f70e",
+      "source_prepared_date": "2026-11-16",
+      "original_review_status": "Literature-grounded draft; pending obstetric and RDN sign-off",
+      "clinical_scope": "Nutritional support for pregnancies at elevated risk of preeclampsia, with special focus on calcium intake. Clearly separate risk-reduction guidance before disease develops from care after a diagnosis. Preeclampsia requires medical management, not diet-only treatment.",
+      "review_notes": [
+        "Source check completed: November 16, 2026. This is an evidence-informed synthesis, not a systematic review or a clinician-approved institutional guideline. Review pending: obstetric specialist, RDN, patient-safety reviewer, and local clinical governance. Check for guideline updates and source access before deployment. No source has been assigned an independent GRADE score by this project.",
+        "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+        "Research prototype reference only. Draft for qualified obstetric and registered dietitian review. Not patient-specific advice; not approved for autonomous clinical decision-making.",
+        "Review state: DRAFT / NOT CLINICALLY APPROVED. Suggested refresh: at least annually and when a relevant society guideline changes. Source links should be tested during ingestion."
+      ],
+      "recommendations": [
+        {
+          "recommendation_id": "NUTR-PREECLAMPSIA-001:R01",
+          "text": "Assess calcium intake  Review dietary calcium from dairy or fortified alternatives, calcium-set tofu, and other culturally appropriate sources. Promote adequate dietary calcium. [WHOcal, NIH]",
+          "evidence_characterization": "Evidence characterization: Established guideline recommendation",
+          "source_locator": "word/document.xml:p15",
+          "citation_ids": [
+            "NUTR-PREECLAMPSIA-001:WHOcal",
+            "NUTR-PREECLAMPSIA-001:NIH"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-PREECLAMPSIA-001:R02",
+          "text": "Context-specific calcium supplements  WHO recommends 1.5–2.0 g/day oral elemental calcium supplementation in populations with low dietary calcium intake to reduce preeclampsia risk. This is a context-specific preventive recommendation—not a universal supplement order; clinicians should determine applicability, dose and interactions. [WHOcal, NIH]",
+          "evidence_characterization": "Evidence characterization: Moderate-certainty evidence in WHO recommendation",
+          "source_locator": "word/document.xml:p17",
+          "citation_ids": [
+            "NUTR-PREECLAMPSIA-001:WHOcal",
+            "NUTR-PREECLAMPSIA-001:NIH"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-PREECLAMPSIA-001:R03",
+          "text": "Balanced prenatal diet  Encourage nutrient-dense meals supporting sufficient protein, iron, folate and other pregnancy needs, in line with individualized prenatal nutrition assessment. This supports general maternal health; it is not a proven treatment for preeclampsia. [NIH]",
+          "evidence_characterization": "Evidence characterization: General prenatal guidance; not a disease-specific treatment",
+          "source_locator": "word/document.xml:p19",
+          "citation_ids": [
+            "NUTR-PREECLAMPSIA-001:NIH"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-PREECLAMPSIA-001:R04",
+          "text": "Salt and supplements  Do not impose salt restriction solely to prevent preeclampsia. WHO does not recommend vitamins C and E supplements specifically to prevent the condition. [WHOpe]",
+          "evidence_characterization": "Evidence characterization: Established negative recommendations",
+          "source_locator": "word/document.xml:p21",
+          "citation_ids": [
+            "NUTR-PREECLAMPSIA-001:WHOpe"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "NUTR-PREECLAMPSIA-001:WHOcal",
+          "original_label": "WHOcal",
+          "bibliographic_text": "[WHOcal] World Health Organization. “WHO recommendation: Calcium supplementation during pregnancy for prevention of pre-eclampsia and its complications.” Publication: November 3, 2018; reiterated in WHO 2025 maternal-health compilation. https://fctc.who.int/resources/publications/i/item/9789241550451",
+          "url": "https://fctc.who.int/resources/publications/i/item/9789241550451",
+          "source_locator": "word/document.xml:p32",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-PREECLAMPSIA-001:WHOpe",
+          "original_label": "WHOpe",
+          "bibliographic_text": "[WHOpe] World Health Organization. “WHO recommendations for prevention and treatment of pre-eclampsia and eclampsia.” Publication: 2011. https://www.ncbi.nlm.nih.gov/books/NBK140555/",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK140555/",
+          "source_locator": "word/document.xml:p33",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-PREECLAMPSIA-001:NIH",
+          "original_label": "NIH",
+          "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. “Dietary Supplements and Life Stages: Pregnancy,” health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "source_locator": "word/document.xml:p34",
+          "verification_status": "unverified"
+        }
+      ],
+      "review_conditions": [
+        {
+          "restriction_id": "NUTR-PREECLAMPSIA-001:S1",
+          "text": "Do not suggest calcium or food changes can treat an established case of preeclampsia or replace blood pressure surveillance, medications, or timely obstetric care.",
+          "source_locator": "word/document.xml:p24"
+        },
+        {
+          "restriction_id": "NUTR-PREECLAMPSIA-001:S2",
+          "text": "High-dose calcium requires clinician oversight; assess calcium from diet, current supplements, kidney disease/stones, interactions, and timing relative to iron.",
+          "source_locator": "word/document.xml:p25"
+        },
+        {
+          "restriction_id": "NUTR-PREECLAMPSIA-001:S3",
+          "text": "Avoid suggesting salt restriction as a preeclampsia prevention strategy or indiscriminate high-dose antioxidants.",
+          "source_locator": "word/document.xml:p26"
+        },
+        {
+          "restriction_id": "NUTR-PREECLAMPSIA-001:S4",
+          "text": "Concerning symptoms such as severe headache, vision changes, right-upper-abdominal pain, or breathing difficulty require urgent medical assessment, not dietary troubleshooting.",
+          "source_locator": "word/document.xml:p27"
+        },
+        {
+          "restriction_id": "NUTR-PREECLAMPSIA-001:S5",
+          "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+          "source_locator": "word/document.xml:p30"
+        }
+      ],
+      "approval": {
+        "status": "unapproved",
+        "scope": "clinical",
+        "reviewers": [],
+        "approved_at": null,
+        "review_due_at": null,
+        "reviewed_content_sha256": null,
+        "permitted_recommendation_ids": [],
+        "applicability_reviewed": false
+      }
+    },
+    {
+      "document_id": "NUTR-EMERGENCY_CESAREAN-001",
+      "diagnosis": "emergency_cesarean",
+      "title": "Emergency Cesarean Delivery",
+      "source_version": "v0.1",
+      "source_path": "docs/EMERGENCY_CESAREAN_Nutrition_Reference.docx",
+      "source_sha256": "26c16664caa26e81f46907f0aeec18ee82f87dc0cbf2a95c23347e2047135883",
+      "source_prepared_date": "2026-11-16",
+      "original_review_status": "Literature-grounded draft; pending obstetric and RDN sign-off",
+      "clinical_scope": "General prenatal nutrition to support maternal health and correction of deficiencies in pregnancies with elevated predicted emergency cesarean risk. No diet is established as a direct preventive intervention for emergency cesarean delivery. Perioperative protocols for planned cesarean surgery must not be applied indiscriminately to urgent surgery.",
+      "review_notes": [
+        "Source check completed: November 16, 2026. This is an evidence-informed synthesis, not a systematic review or a clinician-approved institutional guideline. Review pending: obstetric specialist, RDN, patient-safety reviewer, and local clinical governance. Check for guideline updates and source access before deployment. No source has been assigned an independent GRADE score by this project.",
+        "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+        "Research prototype reference only. Draft for qualified obstetric and registered dietitian review. Not patient-specific advice; not approved for autonomous clinical decision-making.",
+        "Review state: DRAFT / NOT CLINICALLY APPROVED. Suggested refresh: at least annually and when a relevant society guideline changes. Source links should be tested during ingestion."
+      ],
+      "recommendations": [
+        {
+          "recommendation_id": "NUTR-EMERGENCY_CESAREAN-001:R01",
+          "text": "Support maternal nutritional status  Review nutrition quality and access to adequate protein, iron-containing foods, folate and other needed micronutrients; refer for nutrition assessment when anemia, diabetes, or insufficient intake is present. [NIH, ERAS]",
+          "evidence_characterization": "Evidence characterization: General prenatal/perioperative supportive guidance",
+          "source_locator": "word/document.xml:p15",
+          "citation_ids": [
+            "NUTR-EMERGENCY_CESAREAN-001:NIH",
+            "NUTR-EMERGENCY_CESAREAN-001:ERAS"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-EMERGENCY_CESAREAN-001:R02",
+          "text": "Manage relevant comorbidities  For concurrent GDM, use GDM-specific medical nutrition therapy; manage gestational weight gain in an individualized way. Enhanced-recovery guidance endorses optimizing diabetes, obesity, anemia and other comorbidities before delivery when possible. [ERAS, ADA, CDC]",
+          "evidence_characterization": "Evidence characterization: Indirect supportive guidance; not direct emergency-cesarean prevention",
+          "source_locator": "word/document.xml:p17",
+          "citation_ids": [
+            "NUTR-EMERGENCY_CESAREAN-001:ERAS",
+            "NUTR-EMERGENCY_CESAREAN-001:ADA",
+            "NUTR-EMERGENCY_CESAREAN-001:CDC"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-EMERGENCY_CESAREAN-001:R03",
+          "text": "Distinguish elective from urgent surgery  Published enhanced-recovery fasting and carbohydrate-drink recommendations are directed primarily to scheduled cesarean care. Emergency delivery requires real-time anesthesiology/obstetric instructions; the nutrition agent should not generate preoperative fasting directions. [ERAS]",
+          "evidence_characterization": "Evidence characterization: Applicability limitation",
+          "source_locator": "word/document.xml:p19",
+          "citation_ids": [
+            "NUTR-EMERGENCY_CESAREAN-001:ERAS"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-EMERGENCY_CESAREAN-001:R04",
+          "text": "Postpartum support  After surgery, nutritional intake and hydration should follow the clinical recovery plan and tolerance; refer to institutional postpartum protocols rather than assuming elective-surgery enhanced recovery instructions apply to every emergency case. [ERAS]",
+          "evidence_characterization": "Evidence characterization: Clinical pathway dependent",
+          "source_locator": "word/document.xml:p21",
+          "citation_ids": [
+            "NUTR-EMERGENCY_CESAREAN-001:ERAS"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "NUTR-EMERGENCY_CESAREAN-001:ERAS",
+          "original_label": "ERAS",
+          "bibliographic_text": "[ERAS] Wilson RD et al. “Guidelines for antenatal and preoperative care in cesarean delivery: Enhanced Recovery After Surgery Society recommendations (part 1)—2025 update.” American Journal of Obstetrics and Gynecology. Publication: Online April 2025; journal issue January 2026. https://doi.org/10.1016/j.ajog.2025.01.014",
+          "url": "https://doi.org/10.1016/j.ajog.2025.01.014",
+          "source_locator": "word/document.xml:p32",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-EMERGENCY_CESAREAN-001:NIH",
+          "original_label": "NIH",
+          "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. “Dietary Supplements and Life Stages: Pregnancy,” health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "source_locator": "word/document.xml:p33",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-EMERGENCY_CESAREAN-001:ADA",
+          "original_label": "ADA",
+          "bibliographic_text": "[ADA] American Diabetes Association Professional Practice Committee. “15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026.” Diabetes Care, 2026. Publication: 2026. https://doi.org/10.2337/dc26-s015",
+          "url": "https://doi.org/10.2337/dc26-s015",
+          "source_locator": "word/document.xml:p34",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-EMERGENCY_CESAREAN-001:CDC",
+          "original_label": "CDC",
+          "bibliographic_text": "[CDC] Centers for Disease Control and Prevention. “Weight Gain During Pregnancy.” Publication: May 15, 2024. https://www.cdc.gov/maternal-infant-health/pregnancy-weight/",
+          "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/",
+          "source_locator": "word/document.xml:p35",
+          "verification_status": "unverified"
+        }
+      ],
+      "review_conditions": [
+        {
+          "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S1",
+          "text": "Never assert that a dietary intervention will prevent emergency cesarean delivery or change an emergency delivery decision.",
+          "source_locator": "word/document.xml:p24"
+        },
+        {
+          "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S2",
+          "text": "Do not advise eating, drinking, fasting, or carbohydrate loading when labor, anesthesia, or urgent surgery may be imminent; follow bedside clinical orders.",
+          "source_locator": "word/document.xml:p25"
+        },
+        {
+          "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S3",
+          "text": "Elective preoperative carbohydrate beverages may be inappropriate with diabetes or other contraindications and are not an emergency protocol.",
+          "source_locator": "word/document.xml:p26"
+        },
+        {
+          "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S4",
+          "text": "Do not delay urgent obstetric or anesthetic care for nutrition assessment.",
+          "source_locator": "word/document.xml:p27"
+        },
+        {
+          "restriction_id": "NUTR-EMERGENCY_CESAREAN-001:S5",
+          "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+          "source_locator": "word/document.xml:p30"
+        }
+      ],
+      "approval": {
+        "status": "unapproved",
+        "scope": "clinical",
+        "reviewers": [],
+        "approved_at": null,
+        "review_due_at": null,
+        "reviewed_content_sha256": null,
+        "permitted_recommendation_ids": [],
+        "applicability_reviewed": false
+      }
+    },
+    {
+      "document_id": "NUTR-LGA_MACROSOMIA-001",
+      "diagnosis": "lga_macrosomia",
+      "title": "Large for Gestational Age / Macrosomia",
+      "source_version": "v0.1",
+      "source_path": "docs/LGA_MACROSOMIA_Nutrition_Reference.docx",
+      "source_sha256": "cfd3adfbbc7eabfd4e1c3f2865ec63d580de2c062de0aa1748dea6aeb9b9737a",
+      "source_prepared_date": "2026-11-16",
+      "original_review_status": "Literature-grounded draft; pending obstetric and RDN sign-off",
+      "clinical_scope": "Prenatal nutrition education for pregnancies with increased predicted probability of LGA/macrosomia, with emphasis on maternal glycemia and appropriate gestational weight gain. LGA (gestational-age percentile) and macrosomia (absolute birth-weight threshold) are distinct outcomes; nutrition evidence is mainly indirect.",
+      "review_notes": [
+        "Source check completed: November 16, 2026. This is an evidence-informed synthesis, not a systematic review or a clinician-approved institutional guideline. Review pending: obstetric specialist, RDN, patient-safety reviewer, and local clinical governance. Check for guideline updates and source access before deployment. No source has been assigned an independent GRADE score by this project.",
+        "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+        "Research prototype reference only. Draft for qualified obstetric and registered dietitian review. Not patient-specific advice; not approved for autonomous clinical decision-making.",
+        "Review state: DRAFT / NOT CLINICALLY APPROVED. Suggested refresh: at least annually and when a relevant society guideline changes. Source links should be tested during ingestion."
+      ],
+      "recommendations": [
+        {
+          "recommendation_id": "NUTR-LGA_MACROSOMIA-001:R01",
+          "text": "Screen and manage glucose abnormalities  If GDM or diabetes is present, implement individualized nutrition therapy, glucose monitoring and medical treatment under the clinical team. Favor higher-quality carbohydrates and avoid sugar-sweetened drinks. [ADA]",
+          "evidence_characterization": "Evidence characterization: Established diabetes care; indirect relevance to fetal growth",
+          "source_locator": "word/document.xml:p15",
+          "citation_ids": [
+            "NUTR-LGA_MACROSOMIA-001:ADA"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-LGA_MACROSOMIA-001:R02",
+          "text": "Review gestational weight gain  Use pre-pregnancy BMI, singleton/multiple pregnancy, gestational age, weight trajectory and clinical context. CDC lists total pregnancy gain of 11–20 lb for singleton pregnancies with pre-pregnancy BMI in the obesity range; this is population guidance, not an automatic late-pregnancy target. [CDC]",
+          "evidence_characterization": "Evidence characterization: Population guidance",
+          "source_locator": "word/document.xml:p17",
+          "citation_ids": [
+            "NUTR-LGA_MACROSOMIA-001:CDC"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-LGA_MACROSOMIA-001:R03",
+          "text": "Maintain nutrient adequacy  Encourage nutrient-dense whole foods, produce, legumes, whole grains, healthy fats and adequate protein. Avoid crash diets or attempts to restrict fetal growth. [ADA, NIH]",
+          "evidence_characterization": "Evidence characterization: Supportive prenatal guidance",
+          "source_locator": "word/document.xml:p19",
+          "citation_ids": [
+            "NUTR-LGA_MACROSOMIA-001:ADA",
+            "NUTR-LGA_MACROSOMIA-001:NIH"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        },
+        {
+          "recommendation_id": "NUTR-LGA_MACROSOMIA-001:R04",
+          "text": "Interpret high-risk model result carefully  An elevated predicted risk is not a diagnosis of fetal overgrowth. Sonographic growth assessment and clinical decisions remain with obstetric clinicians. [ACOG]",
+          "evidence_characterization": "Evidence characterization: Clinical boundary",
+          "source_locator": "word/document.xml:p21",
+          "citation_ids": [
+            "NUTR-LGA_MACROSOMIA-001:ACOG"
+          ],
+          "applicable_contexts": [],
+          "feature_requirements": [],
+          "education_only": true
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "NUTR-LGA_MACROSOMIA-001:ACOG",
+          "original_label": "ACOG",
+          "bibliographic_text": "[ACOG] American College of Obstetricians and Gynecologists. “Macrosomia,” Practice Bulletin No. 216. Publication: January 2020; reaffirmed 2026. https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/01/macrosomia",
+          "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/01/macrosomia",
+          "source_locator": "word/document.xml:p32",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-LGA_MACROSOMIA-001:ADA",
+          "original_label": "ADA",
+          "bibliographic_text": "[ADA] American Diabetes Association Professional Practice Committee. “15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026.” Diabetes Care, 2026. Publication: 2026. https://doi.org/10.2337/dc26-s015",
+          "url": "https://doi.org/10.2337/dc26-s015",
+          "source_locator": "word/document.xml:p33",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-LGA_MACROSOMIA-001:CDC",
+          "original_label": "CDC",
+          "bibliographic_text": "[CDC] Centers for Disease Control and Prevention. “Weight Gain During Pregnancy.” Publication: May 15, 2024. https://www.cdc.gov/maternal-infant-health/pregnancy-weight/",
+          "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/",
+          "source_locator": "word/document.xml:p34",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-LGA_MACROSOMIA-001:NIH",
+          "original_label": "NIH",
+          "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. “Dietary Supplements and Life Stages: Pregnancy,” health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "source_locator": "word/document.xml:p35",
+          "verification_status": "unverified"
+        }
+      ],
+      "review_conditions": [
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S1",
+          "text": "Do not prescribe energy deficits, fasting, ketogenic diets, or weight-loss programs solely to reduce predicted macrosomia risk.",
+          "source_locator": "word/document.xml:p24"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S2",
+          "text": "Do not claim a specific meal, nutrient, or amount of carbohydrate can reliably prevent LGA/macrosomia.",
+          "source_locator": "word/document.xml:p25"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S3",
+          "text": "Weight-gain ranges must be contextualized for BMI, pregnancy plurality and trajectory; avoid stigma or rigid cutoffs.",
+          "source_locator": "word/document.xml:p26"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S4",
+          "text": "Do not infer need for cesarean delivery or change birth planning from nutrition guidance or an ML probability.",
+          "source_locator": "word/document.xml:p27"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S5",
+          "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+          "source_locator": "word/document.xml:p30"
+        }
+      ],
+      "approval": {
+        "status": "unapproved",
+        "scope": "clinical",
+        "reviewers": [],
+        "approved_at": null,
+        "review_due_at": null,
+        "reviewed_content_sha256": null,
+        "permitted_recommendation_ids": [],
+        "applicability_reviewed": false
+      }
+    }
+  ]
+}

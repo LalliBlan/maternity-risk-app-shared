@@ -1,0 +1,277 @@
+{
+  "status": "explained",
+  "explanation": {
+    "visit_id": "PG00001_V05",
+    "selected_outcome": "gdm",
+    "prediction_id": "PRED_PG00001_V05_gdm",
+    "prediction_run_id": "RUN_PG00001_V05",
+    "status": "explained",
+    "abstention_reason": null,
+    "narrative": "This synthetic explanation is not clinically validated. Supplied contributions describe model associations, not clinical causation.\ngestational_age_days (Gestational age known at encounter) has recorded value 196 days. Its supplied contribution of -0.168 log odds decreases the model score relative to its explanation baseline.\ngestational_weight_gain_kg (Current minus pre-pregnancy weight) has recorded value 3.838 kg. Its supplied contribution of -0.07905 log odds decreases the model score relative to its explanation baseline.\nprepregnancy_bmi (Pre-pregnancy body mass index) has recorded value 28.9 kg/m². Its supplied contribution of -0.0605 log odds decreases the model score relative to its explanation baseline.\nhba1c (Glycated hemoglobin) has recorded value 4.978 %. Its supplied contribution of -0.0555 log odds decreases the model score relative to its explanation baseline.\nmaternal_age_years (Age at pregnancy start) has recorded value 28 years. Its supplied contribution of -0.05 log odds decreases the model score relative to its explanation baseline.",
+    "contributing_features": [
+      {
+        "feature_name": "gestational_age_days",
+        "feature_value": "196",
+        "shap_value": "-0.168",
+        "direction": "decreases",
+        "shap_scale": "log_odds",
+        "used_mock_imputation": false,
+        "text": "gestational_age_days (Gestational age known at encounter) has recorded value 196 days. Its supplied contribution of -0.168 log odds decreases the model score relative to its explanation baseline.",
+        "evidence": {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "feature_name": "gestational_age_days",
+          "rank": 1
+        }
+      },
+      {
+        "feature_name": "gestational_weight_gain_kg",
+        "feature_value": "3.838",
+        "shap_value": "-0.07905",
+        "direction": "decreases",
+        "shap_scale": "log_odds",
+        "used_mock_imputation": false,
+        "text": "gestational_weight_gain_kg (Current minus pre-pregnancy weight) has recorded value 3.838 kg. Its supplied contribution of -0.07905 log odds decreases the model score relative to its explanation baseline.",
+        "evidence": {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "feature_name": "gestational_weight_gain_kg",
+          "rank": 2
+        }
+      },
+      {
+        "feature_name": "prepregnancy_bmi",
+        "feature_value": "28.9",
+        "shap_value": "-0.0605",
+        "direction": "decreases",
+        "shap_scale": "log_odds",
+        "used_mock_imputation": false,
+        "text": "prepregnancy_bmi (Pre-pregnancy body mass index) has recorded value 28.9 kg/m². Its supplied contribution of -0.0605 log odds decreases the model score relative to its explanation baseline.",
+        "evidence": {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "feature_name": "prepregnancy_bmi",
+          "rank": 3
+        }
+      },
+      {
+        "feature_name": "hba1c",
+        "feature_value": "4.978",
+        "shap_value": "-0.0555",
+        "direction": "decreases",
+        "shap_scale": "log_odds",
+        "used_mock_imputation": false,
+        "text": "hba1c (Glycated hemoglobin) has recorded value 4.978 %. Its supplied contribution of -0.0555 log odds decreases the model score relative to its explanation baseline.",
+        "evidence": {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "feature_name": "hba1c",
+          "rank": 4
+        }
+      },
+      {
+        "feature_name": "maternal_age_years",
+        "feature_value": "28",
+        "shap_value": "-0.05",
+        "direction": "decreases",
+        "shap_scale": "log_odds",
+        "used_mock_imputation": false,
+        "text": "maternal_age_years (Age at pregnancy start) has recorded value 28 years. Its supplied contribution of -0.05 log odds decreases the model score relative to its explanation baseline.",
+        "evidence": {
+          "prediction_id": "PRED_PG00001_V05_gdm",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "feature_name": "maternal_age_years",
+          "rank": 5
+        }
+      }
+    ],
+    "warnings": [
+      {
+        "code": "synthetic_not_validated",
+        "feature_names": []
+      },
+      {
+        "code": "association_not_causation",
+        "feature_names": []
+      },
+      {
+        "code": "log_odds_not_percentage_points",
+        "feature_names": []
+      },
+      {
+        "code": "top_five_partial",
+        "feature_names": []
+      },
+      {
+        "code": "derived_lineage_not_verified",
+        "feature_names": []
+      },
+      {
+        "code": "missing_features",
+        "feature_names": [
+          "autoimmune_disease",
+          "ogtt_1h",
+          "ogtt_2h",
+          "ogtt_3h",
+          "ogtt_fasting"
+        ]
+      }
+    ],
+    "is_synthetic": true,
+    "clinically_validated": false
+  },
+  "authoritative_prediction": {
+    "prediction_id": "PRED_PG00001_V05_gdm",
+    "prediction_run_id": "RUN_PG00001_V05",
+    "visit_id": "PG00001_V05",
+    "pregnancy_id": "PG00001",
+    "feature_snapshot_id": "SNAP_PG00001_V05",
+    "model_version": "MOCK_NO_TRAINED_NN_v1",
+    "preprocessing_version": "MOCK_none_v1",
+    "calibration_version": "MOCK_uncalibrated",
+    "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+    "outcome_name": "gdm",
+    "predicted_probability": "0.1186577218",
+    "risk_category": "Low",
+    "prediction_status": "scored",
+    "prediction_timestamp": "2023-07-16T09:40:02Z",
+    "feature_cutoff_at": "2023-07-16T09:40:00Z",
+    "gestational_age_days": 196,
+    "status_reason": null,
+    "prediction_source": "synthetic_mock",
+    "is_synthetic": true,
+    "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+    "base_value_logit": "-1.65",
+    "other_features_contribution_logit": "0.057847",
+    "model_input_features": [
+      "prepregnancy_bmi",
+      "maternal_age_years",
+      "gestational_age_days",
+      "fasting_glucose",
+      "glucose_challenge_50g_1h",
+      "family_history_diabetes",
+      "prior_gdm",
+      "pcos_history",
+      "prediabetes_history",
+      "gestational_weight_gain_kg",
+      "hba1c"
+    ],
+    "top_5_shap": [
+      {
+        "prediction_id": "PRED_PG00001_V05_gdm",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "gdm",
+        "rank": 1,
+        "feature_name": "gestational_age_days",
+        "feature_value": 196,
+        "shap_value": "-0.168",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      },
+      {
+        "prediction_id": "PRED_PG00001_V05_gdm",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "gdm",
+        "rank": 2,
+        "feature_name": "gestational_weight_gain_kg",
+        "feature_value": "3.838",
+        "shap_value": "-0.07905",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      },
+      {
+        "prediction_id": "PRED_PG00001_V05_gdm",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "gdm",
+        "rank": 3,
+        "feature_name": "prepregnancy_bmi",
+        "feature_value": "28.9",
+        "shap_value": "-0.0605",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      },
+      {
+        "prediction_id": "PRED_PG00001_V05_gdm",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "gdm",
+        "rank": 4,
+        "feature_name": "hba1c",
+        "feature_value": "4.978",
+        "shap_value": "-0.0555",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      },
+      {
+        "prediction_id": "PRED_PG00001_V05_gdm",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "gdm",
+        "rank": 5,
+        "feature_name": "maternal_age_years",
+        "feature_value": "28",
+        "shap_value": "-0.05",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      }
+    ]
+  },
+  "warnings": [
+    {
+      "code": "synthetic_not_validated",
+      "feature_names": []
+    },
+    {
+      "code": "association_not_causation",
+      "feature_names": []
+    },
+    {
+      "code": "log_odds_not_percentage_points",
+      "feature_names": []
+    },
+    {
+      "code": "top_five_partial",
+      "feature_names": []
+    },
+    {
+      "code": "derived_lineage_not_verified",
+      "feature_names": []
+    },
+    {
+      "code": "missing_features",
+      "feature_names": [
+        "autoimmune_disease",
+        "ogtt_1h",
+        "ogtt_2h",
+        "ogtt_3h",
+        "ogtt_fasting"
+      ]
+    }
+  ],
+  "message": "Validated explanation.",
+  "execution": {
+    "tool_calls": 1,
+    "model_calls": 2,
+    "input_tokens": 20,
+    "output_tokens": 10,
+    "latency_ms": 27.660541993100196,
+    "failure_codes": [],
+    "sdk_guardrail_checked": true,
+    "application_validation_checked": true
+  },
+  "is_synthetic": true,
+  "clinically_validated": false
+}

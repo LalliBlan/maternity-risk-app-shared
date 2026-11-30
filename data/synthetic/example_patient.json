@@ -1,0 +1,23 @@
+{
+  "patient": {
+    "patient_id": "synthetic-patient-001",
+    "age": 32,
+    "synthetic": true
+  },
+  "pregnancy": {
+    "pregnancy_id": "synthetic-pregnancy-001",
+    "patient_id": "synthetic-patient-001",
+    "estimated_due_date": "2027-02-15",
+    "pregnancy_start_date": "2026-05-11"
+  },
+  "visit": {
+    "visit_id": "synthetic-visit-001",
+    "pregnancy_id": "synthetic-pregnancy-001",
+    "visit_date": "2026-09-28",
+    "gestational_age_weeks": 20,
+    "weight_kg": 85,
+    "bmi": 31.2,
+    "systolic_blood_pressure": 118,
+    "diastolic_blood_pressure": 76
+  }
+}

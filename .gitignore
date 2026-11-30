@@ -1,0 +1,28 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.DS_Store
+~$*
+.vscode/*
+!.vscode/launch.json
+*.log
+# Only synthetic sample data belongs in this project.
+data/*
+!data/synthetic/
+!data/knowledge/
+
+# Local live-run artifacts are not source data.
+artifacts/live/
+artifacts/diagnostics/
+artifacts/demonstrations/

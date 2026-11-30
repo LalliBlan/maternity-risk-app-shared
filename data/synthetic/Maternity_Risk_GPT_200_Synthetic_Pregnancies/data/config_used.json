@@ -1,0 +1,88 @@
+{
+  "seed": 20261010,
+  "n_pregnancies": 200,
+  "age_bands_years": [
+    [
+      18,
+      24
+    ],
+    [
+      25,
+      29
+    ],
+    [
+      30,
+      34
+    ],
+    [
+      35,
+      39
+    ],
+    [
+      40,
+      45
+    ]
+  ],
+  "prediction_start_ga_days": 196,
+  "visit_days": [
+    84,
+    140,
+    168,
+    182,
+    196,
+    210,
+    224,
+    238,
+    252,
+    266
+  ],
+  "scenario_cycle": [
+    "no_complications_low",
+    "no_complications_mixed",
+    "no_complications_high",
+    "gdm_early",
+    "gdm_late",
+    "preeclampsia",
+    "emergency_cesarean",
+    "lga_macrosomia",
+    "multiple_complications",
+    "pregestational_diabetes"
+  ],
+  "risk_thresholds": {
+    "gdm": {
+      "low_upper": 0.3,
+      "high_lower": 0.6
+    },
+    "preeclampsia": {
+      "low_upper": 0.3,
+      "high_lower": 0.6
+    },
+    "emergency_cesarean": {
+      "low_upper": 0.3,
+      "high_lower": 0.6
+    },
+    "lga_macrosomia": {
+      "low_upper": 0.3,
+      "high_lower": 0.6
+    }
+  },
+  "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+  "model_version": "MOCK_NO_TRAINED_NN_v1",
+  "explanation_version": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+  "outcome_definition_version": "DEMO_ONLY_endpoint_rules_v1",
+  "emergency_cs_categories": [
+    1,
+    2
+  ],
+  "lga_percentile_cutoff": 90,
+  "lga_comparator": ">",
+  "macrosomia_weight_g_cutoff": 4000,
+  "macrosomia_comparator": ">=",
+  "growth_chart_version": "MOCK_GROWTH_PERCENTILES_NOT_CLINICAL_CHART_v1",
+  "trend_window_days": 56,
+  "latest_lab_max_age_days": 180,
+  "latest_ultrasound_max_age_days": 70,
+  "prediction_source": "synthetic_mock",
+  "clinical_use": false,
+  "notes": "All coefficients, thresholds, scenario proportions, birthweight percentiles and endpoint mappings are demo fixture assumptions. No real trained NN, calibration, SHAP computation or clinical adjudication is represented."
+}

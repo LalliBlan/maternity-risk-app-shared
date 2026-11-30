@@ -1,0 +1,54 @@
+{
+  "version": "nutrition-exercise-v1",
+  "purpose": "local_synthetic_exercise_only",
+  "sources": [
+    {
+      "document_id": "NUTR-GDM-001",
+      "source_version": "v0.1",
+      "content_sha256": "82541f47de20017eb82d66645283266dd06cfc4f577049a7843573b869accef7",
+      "recommendation_contexts": {
+        "NUTR-GDM-001:R01": [
+          "predicted_risk",
+          "already_diagnosed"
+        ],
+        "NUTR-GDM-001:R04": [
+          "predicted_risk",
+          "already_diagnosed"
+        ]
+      }
+    },
+    {
+      "document_id": "NUTR-PREECLAMPSIA-001",
+      "source_version": "v0.1",
+      "content_sha256": "93def86ec4e6eeeb0996a8a9b94332167d63135740c8f17aa3839db2ba6b02d6",
+      "recommendation_contexts": {
+        "NUTR-PREECLAMPSIA-001:R01": [
+          "predicted_risk"
+        ],
+        "NUTR-PREECLAMPSIA-001:R03": [
+          "predicted_risk"
+        ]
+      }
+    },
+    {
+      "document_id": "NUTR-EMERGENCY_CESAREAN-001",
+      "source_version": "v0.1",
+      "content_sha256": "31c2cd056e5807928665d478490630cc7833b983261d910a93f58b701c62cb20",
+      "recommendation_contexts": {
+        "NUTR-EMERGENCY_CESAREAN-001:R01": [
+          "predicted_risk"
+        ]
+      }
+    },
+    {
+      "document_id": "NUTR-LGA_MACROSOMIA-001",
+      "source_version": "v0.1",
+      "content_sha256": "ae45a0c064705e2ae5de326d454bd1725e6637ae169144f9eeb6ad0983ee280b",
+      "recommendation_contexts": {
+        "NUTR-LGA_MACROSOMIA-001:R03": [
+          "predicted_risk"
+        ]
+      }
+    }
+  ]
+}

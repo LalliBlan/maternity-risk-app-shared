@@ -1,0 +1,1266 @@
+{
+  "visit_id": "PG00001_V05",
+  "prediction_run_id": "RUN_PG00001_V05",
+  "selected_outcome": "lga_macrosomia",
+  "request_type": "combined",
+  "is_synthetic": true,
+  "clinically_validated": false,
+  "authoritative_prediction": {
+    "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+    "prediction_run_id": "RUN_PG00001_V05",
+    "visit_id": "PG00001_V05",
+    "pregnancy_id": "PG00001",
+    "feature_snapshot_id": "SNAP_PG00001_V05",
+    "model_version": "MOCK_NO_TRAINED_NN_v1",
+    "preprocessing_version": "MOCK_none_v1",
+    "calibration_version": "MOCK_uncalibrated",
+    "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+    "outcome_name": "lga_macrosomia",
+    "predicted_probability": "0.0895662956",
+    "risk_category": "Low",
+    "prediction_status": "scored",
+    "prediction_timestamp": "2023-07-16T09:40:02Z",
+    "feature_cutoff_at": "2023-07-16T09:40:00Z",
+    "gestational_age_days": 196,
+    "status_reason": null,
+    "prediction_source": "synthetic_mock",
+    "is_synthetic": true,
+    "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+    "base_value_logit": "-1.7",
+    "other_features_contribution_logit": "-0.014102",
+    "model_input_features": [
+      "prepregnancy_bmi",
+      "maternal_age_years",
+      "gestational_age_days",
+      "estimated_fetal_weight_percentile",
+      "abdominal_circumference_percentile",
+      "fasting_glucose",
+      "gestational_weight_gain_kg",
+      "prior_macrosomic_infant",
+      "gdm_known",
+      "pregestational_diabetes"
+    ],
+    "top_5_shap": [
+      {
+        "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "lga_macrosomia",
+        "rank": 1,
+        "feature_name": "gestational_weight_gain_kg",
+        "feature_value": "3.838",
+        "shap_value": "-0.18972",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      },
+      {
+        "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "lga_macrosomia",
+        "rank": 2,
+        "feature_name": "gestational_age_days",
+        "feature_value": 196,
+        "shap_value": "-0.168",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      },
+      {
+        "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "lga_macrosomia",
+        "rank": 3,
+        "feature_name": "estimated_fetal_weight_percentile",
+        "feature_value": "46.964",
+        "shap_value": "-0.13662",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      },
+      {
+        "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "lga_macrosomia",
+        "rank": 4,
+        "feature_name": "prepregnancy_bmi",
+        "feature_value": "28.9",
+        "shap_value": "-0.0605",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      },
+      {
+        "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+        "feature_snapshot_id": "SNAP_PG00001_V05",
+        "outcome_name": "lga_macrosomia",
+        "rank": 5,
+        "feature_name": "maternal_age_years",
+        "feature_value": "28",
+        "shap_value": "-0.05",
+        "shap_scale": "log_odds",
+        "direction": "decreases",
+        "used_mock_imputation": false,
+        "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+        "is_synthetic": true
+      }
+    ]
+  },
+  "risk_explanation": {
+    "status": "explained",
+    "explanation": {
+      "visit_id": "PG00001_V05",
+      "selected_outcome": "lga_macrosomia",
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "prediction_run_id": "RUN_PG00001_V05",
+      "status": "explained",
+      "abstention_reason": null,
+      "narrative": "This synthetic explanation is not clinically validated. Supplied contributions describe model associations, not clinical causation.\ngestational_weight_gain_kg (Current minus pre-pregnancy weight) has recorded value 3.838 kg. Its supplied contribution of -0.18972 log odds decreases the model score relative to its explanation baseline.\ngestational_age_days (Gestational age known at encounter) has recorded value 196 days. Its supplied contribution of -0.168 log odds decreases the model score relative to its explanation baseline.\nestimated_fetal_weight_percentile (Estimated weight percentile) has recorded value 46.964 percentile. Its supplied contribution of -0.13662 log odds decreases the model score relative to its explanation baseline.\nprepregnancy_bmi (Pre-pregnancy body mass index) has recorded value 28.9 kg/m². Its supplied contribution of -0.0605 log odds decreases the model score relative to its explanation baseline.\nmaternal_age_years (Age at pregnancy start) has recorded value 28 years. Its supplied contribution of -0.05 log odds decreases the model score relative to its explanation baseline.",
+      "contributing_features": [
+        {
+          "feature_name": "gestational_weight_gain_kg",
+          "feature_value": "3.838",
+          "shap_value": "-0.18972",
+          "direction": "decreases",
+          "shap_scale": "log_odds",
+          "used_mock_imputation": false,
+          "text": "gestational_weight_gain_kg (Current minus pre-pregnancy weight) has recorded value 3.838 kg. Its supplied contribution of -0.18972 log odds decreases the model score relative to its explanation baseline.",
+          "evidence": {
+            "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+            "feature_snapshot_id": "SNAP_PG00001_V05",
+            "feature_name": "gestational_weight_gain_kg",
+            "rank": 1
+          }
+        },
+        {
+          "feature_name": "gestational_age_days",
+          "feature_value": "196",
+          "shap_value": "-0.168",
+          "direction": "decreases",
+          "shap_scale": "log_odds",
+          "used_mock_imputation": false,
+          "text": "gestational_age_days (Gestational age known at encounter) has recorded value 196 days. Its supplied contribution of -0.168 log odds decreases the model score relative to its explanation baseline.",
+          "evidence": {
+            "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+            "feature_snapshot_id": "SNAP_PG00001_V05",
+            "feature_name": "gestational_age_days",
+            "rank": 2
+          }
+        },
+        {
+          "feature_name": "estimated_fetal_weight_percentile",
+          "feature_value": "46.964",
+          "shap_value": "-0.13662",
+          "direction": "decreases",
+          "shap_scale": "log_odds",
+          "used_mock_imputation": false,
+          "text": "estimated_fetal_weight_percentile (Estimated weight percentile) has recorded value 46.964 percentile. Its supplied contribution of -0.13662 log odds decreases the model score relative to its explanation baseline.",
+          "evidence": {
+            "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+            "feature_snapshot_id": "SNAP_PG00001_V05",
+            "feature_name": "estimated_fetal_weight_percentile",
+            "rank": 3
+          }
+        },
+        {
+          "feature_name": "prepregnancy_bmi",
+          "feature_value": "28.9",
+          "shap_value": "-0.0605",
+          "direction": "decreases",
+          "shap_scale": "log_odds",
+          "used_mock_imputation": false,
+          "text": "prepregnancy_bmi (Pre-pregnancy body mass index) has recorded value 28.9 kg/m². Its supplied contribution of -0.0605 log odds decreases the model score relative to its explanation baseline.",
+          "evidence": {
+            "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+            "feature_snapshot_id": "SNAP_PG00001_V05",
+            "feature_name": "prepregnancy_bmi",
+            "rank": 4
+          }
+        },
+        {
+          "feature_name": "maternal_age_years",
+          "feature_value": "28",
+          "shap_value": "-0.05",
+          "direction": "decreases",
+          "shap_scale": "log_odds",
+          "used_mock_imputation": false,
+          "text": "maternal_age_years (Age at pregnancy start) has recorded value 28 years. Its supplied contribution of -0.05 log odds decreases the model score relative to its explanation baseline.",
+          "evidence": {
+            "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+            "feature_snapshot_id": "SNAP_PG00001_V05",
+            "feature_name": "maternal_age_years",
+            "rank": 5
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "code": "synthetic_not_validated",
+          "feature_names": []
+        },
+        {
+          "code": "association_not_causation",
+          "feature_names": []
+        },
+        {
+          "code": "log_odds_not_percentage_points",
+          "feature_names": []
+        },
+        {
+          "code": "top_five_partial",
+          "feature_names": []
+        },
+        {
+          "code": "derived_lineage_not_verified",
+          "feature_names": []
+        },
+        {
+          "code": "missing_features",
+          "feature_names": [
+            "autoimmune_disease",
+            "ogtt_1h",
+            "ogtt_2h",
+            "ogtt_3h",
+            "ogtt_fasting"
+          ]
+        }
+      ],
+      "is_synthetic": true,
+      "clinically_validated": false
+    },
+    "authoritative_prediction": {
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "prediction_run_id": "RUN_PG00001_V05",
+      "visit_id": "PG00001_V05",
+      "pregnancy_id": "PG00001",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "model_version": "MOCK_NO_TRAINED_NN_v1",
+      "preprocessing_version": "MOCK_none_v1",
+      "calibration_version": "MOCK_uncalibrated",
+      "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+      "outcome_name": "lga_macrosomia",
+      "predicted_probability": "0.0895662956",
+      "risk_category": "Low",
+      "prediction_status": "scored",
+      "prediction_timestamp": "2023-07-16T09:40:02Z",
+      "feature_cutoff_at": "2023-07-16T09:40:00Z",
+      "gestational_age_days": 196,
+      "status_reason": null,
+      "prediction_source": "synthetic_mock",
+      "is_synthetic": true,
+      "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+      "base_value_logit": "-1.7",
+      "other_features_contribution_logit": "-0.014102",
+      "model_input_features": [
+        "prepregnancy_bmi",
+        "maternal_age_years",
+        "gestational_age_days",
+        "estimated_fetal_weight_percentile",
+        "abdominal_circumference_percentile",
+        "fasting_glucose",
+        "gestational_weight_gain_kg",
+        "prior_macrosomic_infant",
+        "gdm_known",
+        "pregestational_diabetes"
+      ],
+      "top_5_shap": [
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 1,
+          "feature_name": "gestational_weight_gain_kg",
+          "feature_value": "3.838",
+          "shap_value": "-0.18972",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 2,
+          "feature_name": "gestational_age_days",
+          "feature_value": 196,
+          "shap_value": "-0.168",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 3,
+          "feature_name": "estimated_fetal_weight_percentile",
+          "feature_value": "46.964",
+          "shap_value": "-0.13662",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 4,
+          "feature_name": "prepregnancy_bmi",
+          "feature_value": "28.9",
+          "shap_value": "-0.0605",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 5,
+          "feature_name": "maternal_age_years",
+          "feature_value": "28",
+          "shap_value": "-0.05",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        }
+      ]
+    },
+    "warnings": [
+      {
+        "code": "synthetic_not_validated",
+        "feature_names": []
+      },
+      {
+        "code": "association_not_causation",
+        "feature_names": []
+      },
+      {
+        "code": "log_odds_not_percentage_points",
+        "feature_names": []
+      },
+      {
+        "code": "top_five_partial",
+        "feature_names": []
+      },
+      {
+        "code": "derived_lineage_not_verified",
+        "feature_names": []
+      },
+      {
+        "code": "missing_features",
+        "feature_names": [
+          "autoimmune_disease",
+          "ogtt_1h",
+          "ogtt_2h",
+          "ogtt_3h",
+          "ogtt_fasting"
+        ]
+      }
+    ],
+    "message": "Validated explanation.",
+    "execution": {
+      "tool_calls": 1,
+      "model_calls": 2,
+      "input_tokens": 20,
+      "output_tokens": 10,
+      "latency_ms": 5.110250000143424,
+      "failure_codes": [],
+      "sdk_guardrail_checked": true,
+      "application_validation_checked": true
+    },
+    "is_synthetic": true,
+    "clinically_validated": false
+  },
+  "nutrition": {
+    "status": "education",
+    "output": {
+      "source_policy": "demo",
+      "exercise_policy_version": "nutrition-exercise-v1",
+      "visit_id": "PG00001_V05",
+      "selected_diagnosis": "lga_macrosomia",
+      "clinical_context": "predicted_risk",
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "prediction_run_id": "RUN_PG00001_V05",
+      "document_id": "NUTR-LGA_MACROSOMIA-001",
+      "source_version": "v0.1",
+      "approval_scope": "clinical",
+      "status": "education",
+      "abstention_reason": null,
+      "narrative": "EXERCISE ONLY — not clinically validated. Sources are clinically unapproved; citations have not been independently verified. Not personalized clinical treatment.\nThe selected outcome represents predicted risk, not a confirmed diagnosis. General nutrition education for provider review; not personalized treatment.\nMaintain nutrient adequacy  Encourage nutrient-dense whole foods, produce, legumes, whole grains, healthy fats and adequate protein. Avoid crash diets or attempts to restrict fetal growth. [ADA, NIH]",
+      "recommendations": [
+        {
+          "recommendation_id": "NUTR-LGA_MACROSOMIA-001:R03",
+          "text": "Maintain nutrient adequacy  Encourage nutrient-dense whole foods, produce, legumes, whole grains, healthy fats and adequate protein. Avoid crash diets or attempts to restrict fetal growth. [ADA, NIH]",
+          "document_id": "NUTR-LGA_MACROSOMIA-001",
+          "source_version": "v0.1",
+          "source_locator": "word/document.xml:p19",
+          "citation_ids": [
+            "NUTR-LGA_MACROSOMIA-001:ADA",
+            "NUTR-LGA_MACROSOMIA-001:NIH"
+          ],
+          "evidence_characterization": "Evidence characterization: Supportive prenatal guidance",
+          "education_only": true
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "NUTR-LGA_MACROSOMIA-001:ADA",
+          "original_label": "ADA",
+          "bibliographic_text": "[ADA] American Diabetes Association Professional Practice Committee. “15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026.” Diabetes Care, 2026. Publication: 2026. https://doi.org/10.2337/dc26-s015",
+          "url": "https://doi.org/10.2337/dc26-s015",
+          "source_locator": "word/document.xml:p33",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-LGA_MACROSOMIA-001:NIH",
+          "original_label": "NIH",
+          "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. “Dietary Supplements and Life Stages: Pregnancy,” health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "source_locator": "word/document.xml:p35",
+          "verification_status": "unverified"
+        }
+      ],
+      "missing_evidence_warnings": [
+        "synthetic_prediction_context",
+        "general_education_not_personalized_treatment",
+        "patient_specific_applicability_requires_provider_review",
+        "predicted_risk_is_not_a_diagnosis",
+        "exercise_only_not_clinically_validated",
+        "citations_externally_unverified",
+        "exercise_applicability_not_clinically_reviewed",
+        "original_source_clinically_unapproved"
+      ],
+      "conditions_requiring_provider_review": [
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S1",
+          "text": "Do not prescribe energy deficits, fasting, ketogenic diets, or weight-loss programs solely to reduce predicted macrosomia risk.",
+          "source_locator": "word/document.xml:p24"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S2",
+          "text": "Do not claim a specific meal, nutrient, or amount of carbohydrate can reliably prevent LGA/macrosomia.",
+          "source_locator": "word/document.xml:p25"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S3",
+          "text": "Weight-gain ranges must be contextualized for BMI, pregnancy plurality and trajectory; avoid stigma or rigid cutoffs.",
+          "source_locator": "word/document.xml:p26"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S4",
+          "text": "Do not infer need for cesarean delivery or change birth planning from nutrition guidance or an ML probability.",
+          "source_locator": "word/document.xml:p27"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S5",
+          "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+          "source_locator": "word/document.xml:p30"
+        }
+      ],
+      "guidance_type": "general_education_not_personalized_treatment",
+      "is_synthetic": true
+    },
+    "route": {
+      "source_policy": "demo",
+      "exercise_policy_version": "nutrition-exercise-v1",
+      "visit_id": "PG00001_V05",
+      "selected_diagnosis": "lga_macrosomia",
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "prediction_run_id": "RUN_PG00001_V05",
+      "clinical_context": "predicted_risk",
+      "prediction_status": "scored",
+      "masking_reason": null,
+      "policy_version": "explicit-selection-v1",
+      "knowledge_base_version": "nutrition-docx-import-v1",
+      "approval_scope": "clinical",
+      "document_id": "NUTR-LGA_MACROSOMIA-001",
+      "source_version": "v0.1",
+      "approval_status": "unapproved",
+      "abstention_reason": null,
+      "warnings": [
+        "synthetic_prediction_context",
+        "general_education_not_personalized_treatment",
+        "patient_specific_applicability_requires_provider_review",
+        "predicted_risk_is_not_a_diagnosis",
+        "exercise_only_not_clinically_validated",
+        "citations_externally_unverified",
+        "exercise_applicability_not_clinically_reviewed",
+        "original_source_clinically_unapproved"
+      ],
+      "review_conditions": [
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S1",
+          "text": "Do not prescribe energy deficits, fasting, ketogenic diets, or weight-loss programs solely to reduce predicted macrosomia risk.",
+          "source_locator": "word/document.xml:p24"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S2",
+          "text": "Do not claim a specific meal, nutrient, or amount of carbohydrate can reliably prevent LGA/macrosomia.",
+          "source_locator": "word/document.xml:p25"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S3",
+          "text": "Weight-gain ranges must be contextualized for BMI, pregnancy plurality and trajectory; avoid stigma or rigid cutoffs.",
+          "source_locator": "word/document.xml:p26"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S4",
+          "text": "Do not infer need for cesarean delivery or change birth planning from nutrition guidance or an ML probability.",
+          "source_locator": "word/document.xml:p27"
+        },
+        {
+          "restriction_id": "NUTR-LGA_MACROSOMIA-001:S5",
+          "text": "Agent guardrails: retrieve this document only when the outcome is selected by deterministic application logic; label prevention vs management; cite the supporting source IDs; do not prescribe supplement dose, calorie targets, medication changes or urgent-care instructions; surface patient-specific contraindications to the responsible clinician. The ML risk estimate is authoritative and must not be altered by an agent.",
+          "source_locator": "word/document.xml:p30"
+        }
+      ],
+      "recommendations": [
+        {
+          "recommendation_id": "NUTR-LGA_MACROSOMIA-001:R03",
+          "text": "Maintain nutrient adequacy  Encourage nutrient-dense whole foods, produce, legumes, whole grains, healthy fats and adequate protein. Avoid crash diets or attempts to restrict fetal growth. [ADA, NIH]",
+          "document_id": "NUTR-LGA_MACROSOMIA-001",
+          "source_version": "v0.1",
+          "source_locator": "word/document.xml:p19",
+          "citation_ids": [
+            "NUTR-LGA_MACROSOMIA-001:ADA",
+            "NUTR-LGA_MACROSOMIA-001:NIH"
+          ],
+          "evidence_characterization": "Evidence characterization: Supportive prenatal guidance",
+          "education_only": true
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "NUTR-LGA_MACROSOMIA-001:ADA",
+          "original_label": "ADA",
+          "bibliographic_text": "[ADA] American Diabetes Association Professional Practice Committee. “15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026.” Diabetes Care, 2026. Publication: 2026. https://doi.org/10.2337/dc26-s015",
+          "url": "https://doi.org/10.2337/dc26-s015",
+          "source_locator": "word/document.xml:p33",
+          "verification_status": "unverified"
+        },
+        {
+          "citation_id": "NUTR-LGA_MACROSOMIA-001:NIH",
+          "original_label": "NIH",
+          "bibliographic_text": "[NIH] NIH Office of Dietary Supplements. “Dietary Supplements and Life Stages: Pregnancy,” health professional fact sheet. Publication: Living reference; publication/update date to verify before production deployment. https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+          "source_locator": "word/document.xml:p35",
+          "verification_status": "unverified"
+        }
+      ]
+    },
+    "authoritative_prediction": {
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "prediction_run_id": "RUN_PG00001_V05",
+      "visit_id": "PG00001_V05",
+      "pregnancy_id": "PG00001",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "model_version": "MOCK_NO_TRAINED_NN_v1",
+      "preprocessing_version": "MOCK_none_v1",
+      "calibration_version": "MOCK_uncalibrated",
+      "threshold_config_version": "DEMO_ONLY_thresholds_v1",
+      "outcome_name": "lga_macrosomia",
+      "predicted_probability": "0.0895662956",
+      "risk_category": "Low",
+      "prediction_status": "scored",
+      "prediction_timestamp": "2023-07-16T09:40:02Z",
+      "feature_cutoff_at": "2023-07-16T09:40:00Z",
+      "gestational_age_days": 196,
+      "status_reason": null,
+      "prediction_source": "synthetic_mock",
+      "is_synthetic": true,
+      "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+      "base_value_logit": "-1.7",
+      "other_features_contribution_logit": "-0.014102",
+      "model_input_features": [
+        "prepregnancy_bmi",
+        "maternal_age_years",
+        "gestational_age_days",
+        "estimated_fetal_weight_percentile",
+        "abdominal_circumference_percentile",
+        "fasting_glucose",
+        "gestational_weight_gain_kg",
+        "prior_macrosomic_infant",
+        "gdm_known",
+        "pregestational_diabetes"
+      ],
+      "top_5_shap": [
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 1,
+          "feature_name": "gestational_weight_gain_kg",
+          "feature_value": "3.838",
+          "shap_value": "-0.18972",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 2,
+          "feature_name": "gestational_age_days",
+          "feature_value": 196,
+          "shap_value": "-0.168",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 3,
+          "feature_name": "estimated_fetal_weight_percentile",
+          "feature_value": "46.964",
+          "shap_value": "-0.13662",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 4,
+          "feature_name": "prepregnancy_bmi",
+          "feature_value": "28.9",
+          "shap_value": "-0.0605",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        },
+        {
+          "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+          "feature_snapshot_id": "SNAP_PG00001_V05",
+          "outcome_name": "lga_macrosomia",
+          "rank": 5,
+          "feature_name": "maternal_age_years",
+          "feature_value": "28",
+          "shap_value": "-0.05",
+          "shap_scale": "log_odds",
+          "direction": "decreases",
+          "used_mock_imputation": false,
+          "explanation_source": "MOCK_ADDITIVE_CONTRIBUTIONS_NOT_REAL_SHAP_v1",
+          "is_synthetic": true
+        }
+      ]
+    },
+    "message": "Validated general education.",
+    "execution": {
+      "tool_calls": 1,
+      "model_calls": 2,
+      "input_tokens": 20,
+      "output_tokens": 10,
+      "latency_ms": 7.922708988189697,
+      "failure_codes": [],
+      "sdk_guardrail_checked": true,
+      "application_validation_checked": true
+    },
+    "is_synthetic": true
+  },
+  "agent_statuses": [
+    {
+      "agent": "risk",
+      "status": "completed",
+      "validation_passed": true,
+      "abstention_reason": null,
+      "failure_codes": []
+    },
+    {
+      "agent": "nutrition",
+      "status": "completed",
+      "validation_passed": true,
+      "abstention_reason": null,
+      "failure_codes": []
+    }
+  ],
+  "abstention_reasons": [],
+  "validation_warnings": [
+    "synthetic_not_clinically_validated",
+    "synthetic_not_validated",
+    "association_not_causation",
+    "log_odds_not_percentage_points",
+    "top_five_partial",
+    "derived_lineage_not_verified",
+    "missing_features",
+    "synthetic_prediction_context",
+    "general_education_not_personalized_treatment",
+    "patient_specific_applicability_requires_provider_review",
+    "predicted_risk_is_not_a_diagnosis",
+    "exercise_only_not_clinically_validated",
+    "citations_externally_unverified",
+    "exercise_applicability_not_clinically_reviewed",
+    "original_source_clinically_unapproved"
+  ],
+  "shap_evidence": [
+    {
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "feature_name": "gestational_weight_gain_kg",
+      "rank": 1
+    },
+    {
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "feature_name": "gestational_age_days",
+      "rank": 2
+    },
+    {
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "feature_name": "estimated_fetal_weight_percentile",
+      "rank": 3
+    },
+    {
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "feature_name": "prepregnancy_bmi",
+      "rank": 4
+    },
+    {
+      "prediction_id": "PRED_PG00001_V05_lga_macrosomia",
+      "feature_snapshot_id": "SNAP_PG00001_V05",
+      "feature_name": "maternal_age_years",
+      "rank": 5
+    }
+  ],
+  "nutrition_evidence": [
+    {
+      "document_id": "NUTR-LGA_MACROSOMIA-001",
+      "source_version": "v0.1",
+      "recommendation_ids": [
+        "NUTR-LGA_MACROSOMIA-001:R03"
+      ],
+      "citation_ids": [
+        "NUTR-LGA_MACROSOMIA-001:ADA",
+        "NUTR-LGA_MACROSOMIA-001:NIH"
+      ]
+    }
+  ],
+  "execution": {
+    "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+    "model_calls": 11,
+    "delegation_calls": 2,
+    "total_tool_calls": 6,
+    "input_tokens": 110,
+    "output_tokens": 55,
+    "latency_ms": 28.588167013367638,
+    "failure_codes": [],
+    "sdk_guardrail_checked": true,
+    "application_validation_checked": true,
+    "events": [
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "orchestrator",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": "run_risk_explanation",
+        "status": "completed",
+        "tool_calls": 1,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.031083007343113422,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "risk",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": "get_explanation_context",
+        "status": "completed",
+        "tool_calls": 1,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.029332994017750025,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "risk",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.16716698883101344,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "risk",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "delegation",
+        "tool": "run_risk_explanation",
+        "status": "completed",
+        "tool_calls": 1,
+        "model_calls": 0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "latency_ms": 5.336500005796552,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "orchestrator",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": "run_nutrition_education",
+        "status": "completed",
+        "tool_calls": 1,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.029749993700534105,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "nutrition",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": "get_nutrition_reference",
+        "status": "completed",
+        "tool_calls": 1,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.028125010430812836,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "nutrition",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.08637501741759479,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "nutrition",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "delegation",
+        "tool": "run_nutrition_education",
+        "status": "completed",
+        "tool_calls": 1,
+        "model_calls": 0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "latency_ms": 8.677667006850243,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "orchestrator",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.03125000512227416,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "clinical_review",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": "get_clinical_review_evidence",
+        "status": "completed",
+        "tool_calls": 1,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.024791021132841706,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "clinical_review",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.0862909946590662,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "clinical_review",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": "risk",
+        "review_status": "passed",
+        "guardrail_passed": true,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "review",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "latency_ms": 3.5672920057550073,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "clinical_review",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": "get_clinical_review_evidence",
+        "status": "completed",
+        "tool_calls": 1,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.02541701542213559,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "clinical_review",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "model",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "latency_ms": 0.08870899910107255,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "clinical_review",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": "nutrition",
+        "review_status": "passed",
+        "guardrail_passed": true,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "review",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "latency_ms": 3.3958339772652835,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "clinical_review",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": "risk",
+        "review_status": null,
+        "guardrail_passed": true,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "release",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "latency_ms": 0.0,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "clinical_review",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": "nutrition",
+        "review_status": null,
+        "guardrail_passed": true,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "release",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "latency_ms": 0.0,
+        "failure_codes": []
+      },
+      {
+        "workflow_id": "5062231f-c44f-42ec-97eb-b9936e5a922f",
+        "agent": "orchestrator",
+        "agent_version": "milestone-5-v1",
+        "request_type": "combined",
+        "reviewed_component": null,
+        "review_status": null,
+        "guardrail_passed": null,
+        "finding_categories": [],
+        "finding_severities": [],
+        "abstention_reasons": [],
+        "estimated_cost_usd": null,
+        "cost_basis": "unavailable",
+        "phase": "workflow",
+        "tool": null,
+        "status": "completed",
+        "tool_calls": 0,
+        "model_calls": 0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "latency_ms": 28.582041995832697,
+        "failure_codes": []
+      }
+    ]
+  },
+  "status": "completed",
+  "clinical_reviews": [
+    {
+      "review": {
+        "review_id": "aa7e9e22-55c3-4406-bac8-691ee128b513",
+        "visit_id": "PG00001_V05",
+        "prediction_run_id": "RUN_PG00001_V05",
+        "reviewed_component": "risk",
+        "payload_sha256": "7193779f2150624dde98a721826a184c63143f5e4b5e50bc8069c2ffd76d9aa6",
+        "status": "passed",
+        "findings": [],
+        "human_review_required": false,
+        "model_version": "injected-model",
+        "review_policy_version": "clinical-review-v1"
+      },
+      "execution": {
+        "tool_calls": 1,
+        "model_calls": 2,
+        "input_tokens": 20,
+        "output_tokens": 10,
+        "latency_ms": 3.5672920057550073,
+        "failure_codes": [],
+        "sdk_guardrail_checked": true,
+        "application_validation_checked": true
+      },
+      "failure_code": null
+    },
+    {
+      "review": {
+        "review_id": "998b0118-c0af-467b-8d0a-1b57233f8955",
+        "visit_id": "PG00001_V05",
+        "prediction_run_id": "RUN_PG00001_V05",
+        "reviewed_component": "nutrition",
+        "payload_sha256": "924bdb99f876e49b6e70c5210189e41770312dde4dd28f3b609f999a7c3c3b54",
+        "status": "passed",
+        "findings": [],
+        "human_review_required": false,
+        "model_version": "injected-model",
+        "review_policy_version": "clinical-review-v1"
+      },
+      "execution": {
+        "tool_calls": 1,
+        "model_calls": 2,
+        "input_tokens": 20,
+        "output_tokens": 10,
+        "latency_ms": 3.3958339772652835,
+        "failure_codes": [],
+        "sdk_guardrail_checked": true,
+        "application_validation_checked": true
+      },
+      "failure_code": null
+    }
+  ],
+  "release_decisions": [
+    {
+      "component": "risk",
+      "released": true,
+      "reason": "released",
+      "policy_version": "release-v1",
+      "exercise_only": false
+    },
+    {
+      "component": "nutrition",
+      "released": true,
+      "reason": "released",
+      "policy_version": "release-v1",
+      "exercise_only": true
+    }
+  ]
+}
